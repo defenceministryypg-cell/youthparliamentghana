@@ -7164,6 +7164,62 @@ birthday: "10-14",
     linkedin: "Richmond Botchway",
     tiktok: "#"
 },
+    {
+    id: "app139",
+    name: "TAKYI BENEDICT OBENG",
+    position: "Municipal Chief Executive (MCE)",
+    constituency: "Wenchi",
+    region: "Bono",
+    parliament: "Youth Parliament Ghana",
+    status: "active",
+    ministry: "Wenchi Municipal Assembly",
+    appointmentDate: "5 November 2026",
+    isMP: false,
+    mpId: null,
+
+    education: "HND Automotive Engineering, Kumasi Technical University (KsTU) — In Progress. Automotive Engineering, Sunyani Methodist Technical Institute — Completed 2025. Basic Education, Libarty Educational Complex — BECE, 2022.",
+
+    profession: "Student, Aspiring Automotive Engineer and Youth Leader",
+
+    experience: "Student leadership, media and public relations, communication, discipline administration, student representation and youth development.",
+
+    biography: "Takyi Benedict Obeng is a young Ghanaian leader from Wenchi Municipality in the Bono Region. He is passionate about youth empowerment, leadership, engineering and national development. He currently serves as Municipal Chief Executive for Wenchi under Youth Parliament Ghana, following his appointment on 5 November 2026. He is pursuing an HND in Automotive Engineering at Kumasi Technical University (KsTU). He also serves as Chairperson of the AAESA Media Team and Public Relations Officer of the Automotive and Agricultural Mechanization Students Association (AAESA), where he contributes to communication, publicity and media production. Previously, he served as Cadet Master Sergeant of the Army Cadet Corps, Discipline Prefect and Course Representative at Sunyani Methodist Technical Institute. His early leadership experience began at Libarty Educational Complex, where he served as School Prefect. He remains committed to student welfare, youth mentorship, community outreach and departmental development, while representing the interests of young people in Wenchi.",
+
+    vision: "To promote youth empowerment, responsible leadership, technical education and inclusive community development in Wenchi Municipality.",
+
+    plans: "To encourage technical and vocational education, promote youth mentorship, strengthen student and community engagement, support youth development initiatives and encourage active participation in local governance.",
+
+    contribution: "Contributes to student communication, publicity and media production through AAESA, while supporting student welfare, youth mentorship and community outreach activities.",
+
+    currentActivities: "Serving as Municipal Chief Executive for Wenchi under Youth Parliament Ghana, Chairperson of the AAESA Media Team and Public Relations Officer of AAESA at Kumasi Technical University.",
+
+    leadershipExperience: "Chairperson, AAESA Media Team, KsTU; Public Relations Officer, Automotive and Agricultural Mechanization Students Association (AAESA), KsTU; Cadet Master Sergeant, Army Cadet Corps, Sunyani Methodist Technical Institute; Discipline Prefect, Sunyani Methodist Technical Institute; Course Representative, Automotive Engineering Class; and School Prefect, Libarty Educational Complex.",
+
+    professionalExperience: "Academic training in Automotive Engineering, with experience in student leadership, media coordination, publicity, communication and organisational activities.",
+
+    focusAreas: [
+        "Youth Empowerment",
+        "Technical and Vocational Education",
+        "Automotive Engineering",
+        "Student Welfare",
+        "Media and Communication",
+        "Youth Mentorship",
+        "Community Development"
+    ],
+
+    slogan: "Leadership, Service and Youth Development",
+
+    image: "images/akyi-benedict-obeng.jpeg",
+    email: "benedicttakyi522@gmail.com",
+    phone: "0599134119",
+    website: "#",
+    facebook: "#",
+    twitter: "#",
+    instagram: "@kstuaaesapro",
+    linkedin: "#",
+    tiktok: "#"
+},
+
 
 
 ];
