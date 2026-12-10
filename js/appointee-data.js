@@ -6583,6 +6583,259 @@ birthday: "10-14",
     linkedin: "#",
     tiktok: "#"
 },
+    {
+    id: "app129",
+    name: "SHADRACK AKWASI NYANTAKYI",
+    position: "District Chief Executive (DCE)",
+    constituency: "Asutifi North",
+    region: "Ahafo",
+    parliament: "Youth Parliament Ghana",
+    status: "active",
+    ministry: "Asutifi North District Assembly",
+    appointmentDate: "29th October 2026",
+    isMP: false,
+    mpId: null,
+    education: [
+        "University of Energy and Natural Resources (UENR) – BSc Fire, Safety and Disaster Management (Currently Pursuing, Admitted 2023/2024)",
+        "Kumasi High School – Secondary Education (Completed 2022)",
+        "Aboabo Akorem – Basic Education, BECE (2019)"
+    ],
+    profession: "Student and Emerging Fire, Safety and Disaster Management Professional",
+    experience: "Student leadership, institutional administration, communication, stakeholder engagement and safety management.",
+    biography: "Hon. Shadrack Akwasi Nyantakyi is a young Ghanaian leader, student and emerging safety professional with a strong interest in leadership, youth empowerment, public service and community development. Born in Kenyasi No. 1 in the Ahafo Region of Ghana, his leadership journey began during his formative years, where he developed an interest in discipline, responsibility and service. He completed his Basic Education Certificate Examination (BECE) in 2019 at Aboabo Akorem in the Ashanti Region. He subsequently gained admission to Kumasi High School for his secondary education, where he demonstrated leadership qualities and served as the Disciplinary Prefect as well as a member of the school's Disciplinary Committee. These responsibilities provided him with valuable experience in student leadership, discipline, teamwork and institutional administration. He completed his secondary education in 2022. In the 2023/2024 academic year, he gained admission to the University of Energy and Natural Resources (UENR), where he is currently pursuing a Bachelor of Science degree in Fire, Safety and Disaster Management. Hon. Nyantakyi currently serves as the District Chief Executive for Asutifi North District under the Youth Parliament of Ghana, having been appointed on 29th October 2026. In this capacity, he is committed to youth representation, leadership development, community advocacy and promoting meaningful youth participation in governance. Beyond his parliamentary responsibilities, he serves as the External Communications Coordinator of the NADeF Scholarship Beneficiaries and Associates (NASBA), where he contributes to communication, stakeholder engagement and the association's activities. His academic and professional interests include occupational health and safety, fire prevention, disaster risk management, building safety and the development of safer communities. Through his leadership experiences and academic pursuits, Hon. Nyantakyi remains committed to promoting responsible leadership, expanding opportunities for young people and contributing to sustainable community development.",
+    vision: "To promote responsible leadership, expand opportunities for young people and contribute to sustainable community development, with a particular focus on safety and disaster risk management.",
+    plans: [
+        "Promote youth participation in local governance and community advocacy.",
+        "Encourage awareness of fire prevention and occupational health and safety.",
+        "Support youth leadership development and mentorship initiatives.",
+        "Promote disaster preparedness and safer community practices.",
+        "Encourage stakeholder engagement and effective communication in community development."
+    ],
+    contribution: "Contributes to communication and stakeholder engagement as External Communications Coordinator of the NADeF Scholarship Beneficiaries and Associates (NASBA).",
+    currentActivities: "Pursuing a BSc in Fire, Safety and Disaster Management at UENR while serving as DCE for Asutifi North District under Youth Parliament Ghana and External Communications Coordinator of NASBA.",
+    leadershipExperience: [
+        "District Chief Executive – Asutifi North District, Youth Parliament Ghana",
+        "External Communications Coordinator – NADeF Scholarship Beneficiaries and Associates (NASBA)",
+        "Disciplinary Prefect – Kumasi High School",
+        "Member – Disciplinary Committee, Kumasi High School"
+    ],
+    professionalExperience: [
+        "Student – Fire, Safety and Disaster Management",
+        "External Communications and Stakeholder Engagement – NASBA"
+    ],
+    focusAreas: [
+        "Youth Empowerment",
+        "Community Development",
+        "Fire Prevention",
+        "Occupational Health and Safety",
+        "Disaster Risk Management",
+        "Building Safety",
+        "Youth Participation in Governance"
+    ],
+    slogan: "To be provided",
+    image: "images/shadrack.jpeg",
+    email: "shadrackakwasin@gmail.com",
+    phone: "0545700968 / 0509625759 / 0591721284",
+    website: "#",
+    facebook: "#",
+    twitter: "#",
+    instagram: "#",
+    linkedin: "#",
+    tiktok: "#"
+},
+{
+    id: "app130",
+    name: "KWAKYE KROFA PRINCE",
+    position: "Youth District Chief Executive (DCE)",
+    constituency: "Fanteakwa North",
+    region: "Eastern",
+    parliament: "Youth Parliament Ghana",
+    status: "active",
+    ministry: "Fanteakwa North District Assembly",
+    appointmentDate: "30th September 2026",
+    isMP: false,
+    mpId: null,
+    education: [
+        "Begoro Mills Duodu Memorial Demonstration – Basic Education",
+        "Mills Duodu Junior High School",
+        "Begoro Presbyterian Senior High School – General Arts",
+        "University of Cape Coast (Distance Education) – Bachelor of Education (ICT), Currently Pursuing"
+    ],
+    profession: "Student, ICT Enthusiast and Graphic Designer",
+    experience: "ICT, graphic design, digital media, creative design, computer applications and visual communication.",
+    biography: "Hon. Kwakye Krofa Prince, also known as Krofa K. Prince, is a dedicated and ambitious individual with an interest in education, ICT and graphic design. He has a passion for learning new skills, developing creative ideas and contributing positively to society. He considers himself hardworking, responsible and committed to personal and professional development. His educational journey began at Begoro Mills Duodu Memorial Demonstration, where he obtained his basic education. He proceeded to Mills Duodu Junior High School and later attended Begoro Presbyterian Senior High School, where he studied General Arts. He is currently pursuing a Bachelor of Education in ICT through distance education at the University of Cape Coast to further develop his knowledge and professional skills. He has a strong interest in ICT, graphic design, digital media and education. He possesses skills in creative design, computer applications and visual communication. He is interested in using technology to solve problems, develop innovative ideas and improve teaching and learning. He is also a member of the Red Cross Association of Ghana.",
+    vision: "To promote education, digital literacy, youth development and the effective use of technology to support community progress.",
+    plans: [
+        "Promote ICT education and digital literacy among young people.",
+        "Encourage creativity, innovation and graphic design skills development.",
+        "Support initiatives that improve teaching and learning through technology.",
+        "Promote youth participation in community development.",
+        "Encourage continuous learning and professional development."
+    ],
+    contribution: "Participates in the Red Cross Association of Ghana and is interested in using ICT, creativity and education to contribute positively to society.",
+    currentActivities: "Currently pursuing a Bachelor of Education in ICT through distance education at the University of Cape Coast while serving as Youth DCE for Fanteakwa North District.",
+    leadershipExperience: [
+        "Youth District Chief Executive – Fanteakwa North District, Youth Parliament Ghana",
+        "Member – Red Cross Association of Ghana"
+    ],
+    professionalExperience: [
+        "Graphic Design",
+        "Creative Design",
+        "Computer Applications",
+        "Digital Media",
+        "Visual Communication"
+    ],
+    focusAreas: [
+        "ICT Education",
+        "Digital Literacy",
+        "Graphic Design",
+        "Youth Empowerment",
+        "Innovation and Technology",
+        "Community Development",
+        "Education"
+    ],
+    slogan: "To be provided",
+    image: "images/kwakye-prince.jpeg",
+    email: "krofaprince3@gmail.com",
+    phone: "0550189982",
+    website: "#",
+    facebook: "#",
+    twitter: "#",
+    instagram: "#",
+    linkedin: "#",
+    tiktok: "#"
+},
+{
+    id: "app131",
+    name: "EMMANUEL ADUSEI",
+    position: "District Chief Executive (DCE)",
+    constituency: "Wassa East",
+    region: "Western",
+    parliament: "Youth Parliament Ghana",
+    status: "active",
+    ministry: "Wassa East District Assembly",
+    appointmentDate: "12th September 2026",
+    isMP: false,
+    mpId: null,
+    education: [
+        "New Subri D/A Junior High School – Basic Education",
+        "Tarkwa Senior High School – Secondary Education",
+        "Oxford Institute of Business and Journalism – HND Journalism and Media Studies (2022)",
+        "Microsoft Training Certificate"
+    ],
+    profession: "Journalist and Media Practitioner",
+    experience: "Journalism, radio and television presentation, news reporting, entertainment hosting, communication and student leadership.",
+    biography: "Emmanuel Adusei is a Ghanaian journalist, media practitioner, and communications enthusiast with experience in radio and television presentation, entertainment hosting, and news reporting. He has worked with Brighter TV, Akoma FM (Media General), Yarib TV, and Wontumi TV/Radio. He received his basic education at New Subri D/A Junior High School and Tarkwa Senior High School before obtaining an HND in Journalism and Media Studies from Oxford Institute of Business and Journalism in 2022. He also holds a Microsoft Training Certificate. During his senior high school days, he demonstrated leadership and versatility, serving as Library Prefect, School Choir Secretary, Robotics Club Organiser, Drama Club President, School Band Leader, and Sabbath Superintendent of GNAAS. Beyond his media career, he has served in various leadership positions, including SRC President, TEIN Vice President, and Communication Officer for NASPA at the Kwadaso Municipal Assembly. He also served as a member of the Ashanti Regional NASPA Committee. He is passionate about journalism, youth empowerment, governance, and using communication to inspire positive change in society.",
+    vision: "To promote effective leadership, youth empowerment, good governance and the use of communication to inspire positive change in communities.",
+    plans: [
+        "Encourage youth participation in local governance and community development.",
+        "Promote effective communication between community members and local authorities.",
+        "Support youth empowerment and leadership development initiatives.",
+        "Encourage media literacy and responsible communication.",
+        "Promote transparency, accountability and community engagement."
+    ],
+    contribution: "Has contributed to media communication, student leadership and youth organisation through journalism, SRC leadership, TEIN and NASPA activities.",
+    currentActivities: "Serving as District Chief Executive for Wassa East under Youth Parliament Ghana and working as a news caster.",
+    leadershipExperience: [
+        "School Compound Overseer – Primary School",
+        "Assistant School Prefect – Junior High School",
+        "Main Library Prefect – Senior High School",
+        "Cadet Band Leader – Senior High School",
+        "School Choir Secretary – Senior High School",
+        "Drama Club President – Senior High School",
+        "Robotics Club Organiser – Senior High School",
+        "Sabbath School Superintendent – GNAAS",
+        "SRC President – Oxford Institute of Business and Journalism",
+        "Vice President – Tertiary Education Institutions Network (TEIN), Oxford Institute of Journalism",
+        "Communication Officer – NASPA, Kwadaso Municipal Assembly",
+        "Ashanti Regional NASPA Committee Member"
+    ],
+    professionalExperience: [
+        "Journalist and News Caster",
+        "Brighter TV",
+        "Akoma FM – Media General",
+        "Yarib TV",
+        "Wontumi TV/Radio"
+    ],
+    focusAreas: [
+        "Youth Empowerment",
+        "Journalism and Media",
+        "Communication",
+        "Local Governance",
+        "Community Development",
+        "Leadership Development",
+        "Public Engagement"
+    ],
+    slogan: "To be provided",
+    image: "images/emmanuel-adusei.jpeg",
+    email: "emmanueladusei299@gmail.com",
+    phone: "+233548695845",
+    website: "#",
+    facebook: "Emmanuel Nana Adusei / Friendly Guyyy",
+    twitter: "Emmanuel Nana Adusei",
+    instagram: "_Manuel / Friendly Guyyy",
+    linkedin: "Emmanuel Nana Adusei",
+    tiktok: "#"
+},
+{
+    id: "app132",
+    name: "FELICIA ADIBEM",
+    position: "Municipal Chief Executive (MCE)",
+    constituency: "Tema West",
+    region: "Greater Accra",
+    parliament: "Youth Parliament Ghana",
+    status: "active",
+    ministry: "Tema West Municipal Assembly",
+    appointmentDate: "11th October 2026",
+    isMP: false,
+    mpId: null,
+    education: [
+        "University of Cape Coast – Bachelor of Commerce (BCom) in Management (Level 400, Currently Pursuing; Expected Completion Year To Be Provided)"
+    ],
+    profession: "Management Student and Emerging Public Administrator",
+    experience: "Student parliamentary governance, public administration, records management, human resource operations and hospitality services.",
+    biography: "Felicia Adibem is a Ghanaian student leader and emerging public administrator with a strong interest in leadership, governance, management, youth empowerment and community development. She is passionate about contributing to national development through effective leadership, responsible representation and active youth participation in democratic governance. She believes that leadership is not merely about occupying positions of authority, but about demonstrating integrity, accountability, dedication and a genuine commitment to improving the lives of others. Felicia has developed leadership and governance experience through student parliamentary activities at the University of Cape Coast, particularly within the Kwame Nkrumah Hall Students' Parliamentary Council. Her involvement in student governance has provided her with opportunities to participate in parliamentary administration, institutional decision-making, student representation and the promotion of accountability and effective leadership. She is currently a Level 400 student pursuing a Bachelor of Commerce (BCom) in Management at the University of Cape Coast. Her academic training has strengthened her understanding of organisational management, leadership, administration, strategic decision-making and institutional development. She has gained practical administrative experience in the Records Office at Tema Metropolitan Assembly (TMA) and the Human Resources Office at Ghana Ports and Harbours Authority (GPHA), Tema. She has also undertaken receptionist training at De-las Lodge. Her professional interests include public administration, organisational management, entrepreneurship, policy development and institutional leadership.",
+    vision: "To promote responsible leadership, inclusive governance, youth empowerment and effective community development through integrity, accountability and active youth participation.",
+    plans: [
+        "Encourage meaningful youth participation in local governance and decision-making.",
+        "Promote accountability, transparency and inclusive leadership.",
+        "Support youth empowerment and leadership development initiatives.",
+        "Encourage effective administrative practices and institutional development.",
+        "Promote community engagement and responsible public service."
+    ],
+    contribution: "Has contributed to student parliamentary governance and institutional administration through her leadership roles and practical administrative experiences.",
+    currentActivities: "Currently pursuing a BCom in Management at the University of Cape Coast while serving as MCE for Tema West Municipal Assembly under Youth Parliament Ghana.",
+    leadershipExperience: [
+        "Municipal Chief Executive – Tema West Municipal Assembly, Youth Parliament Ghana",
+        "Deputy Clerk – Kwame Nkrumah Hall Students' Parliamentary Council, University of Cape Coast",
+        "Senior Officer Marshal – Kwame Nkrumah Hall Students' Parliamentary Council, University of Cape Coast"
+    ],
+    professionalExperience: [
+        "Administrative Experience – Records Office, Tema Metropolitan Assembly (TMA)",
+        "Administrative Experience – Human Resources Office, Ghana Ports and Harbours Authority (GPHA), Tema",
+        "Receptionist Trainee – De-las Lodge"
+    ],
+    focusAreas: [
+        "Public Administration",
+        "Youth Empowerment",
+        "Leadership and Governance",
+        "Organisational Management",
+        "Institutional Development",
+        "Community Development",
+        "Entrepreneurship"
+    ],
+    slogan: "Leadership through integrity, accountability and service.",
+    image: "images/felicia-adibem.jpeg",
+    email: "adibemfelicia7@gmail.com",
+    phone: "0594070562",
+    website: "#",
+    facebook: "LOVELYGIRL",
+    twitter: "#",
+    instagram: "FELICIAADIBEM",
+    linkedin: "Adibem Felicia",
+    tiktok: "#"
+},
+
 
 ];
 // Make appointee records accessible to the birthday system
