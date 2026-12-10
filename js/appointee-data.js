@@ -6835,6 +6835,335 @@ birthday: "10-14",
     linkedin: "Adibem Felicia",
     tiktok: "#"
 },
+    {
+    id: "app133",
+    name: "SALIM BABA NDEBUGRI",
+    position: "Municipal Chief Executive (MCE)",
+    constituency: "Tarkwa-Nsuaem",
+    region: "Western",
+    parliament: "Youth Parliament Ghana",
+    status: "active",
+    ministry: "Tarkwa Nsuaem Municipal Assembly",
+    appointmentDate: "23 October 2026",
+    isMP: false,
+    mpId: null,
+
+    education: "Bachelor of Technology (BTech) in Computer Technology, Kumasi Technical University (KsTU) — In Progress; expected completion in 2027 (subject to confirmation).",
+
+    profession: "Student and Technology Enthusiast",
+
+    experience: "Student leadership, departmental administration, electoral administration, public relations, youth advocacy and community development.",
+
+    biography: "Salim Baba Ndebugri is a young Ghanaian leader, student and youth advocate with a passion for leadership, public service, youth development and community transformation. He is currently pursuing a Bachelor of Technology in Computer Technology at Kumasi Technical University. His leadership journey includes serving as Vice President, Welfare Officer and Acting Organizer of the Computer Science Department. He has also served as Public Relations Officer of Face of the Youth and Faculty Electoral Commissioner for the Faculty of Applied Science and Technology at KsTU. He is the founder of Free the Youth, an initiative focused on educating, connecting and empowering young people. He currently serves as Municipal Chief Executive representing the Tarkwa Nsuaem Constituency under the National Youth Parliament of Ghana.",
+
+    vision: "To promote inclusive leadership, youth empowerment, digital innovation and sustainable community development within the Tarkwa Nsuaem Municipality.",
+
+    plans: "To encourage youth participation in governance, promote digital skills and technology education, support youth development initiatives and strengthen community engagement.",
+
+    contribution: "Contributes to youth development through student governance, electoral administration, youth advocacy and the establishment of Free the Youth.",
+
+    currentActivities: "Pursuing BTech Computer Technology at Kumasi Technical University and serving as Municipal Chief Executive under the National Youth Parliament of Ghana.",
+
+    leadershipExperience: "Vice President, Computer Science Department; Departmental Welfare Officer; Acting Organizer, Computer Science Department; Public Relations Officer, Face of the Youth; Founder, Free the Youth; and Faculty Electoral Commissioner, Faculty of Applied Science and Technology, KsTU.",
+
+    professionalExperience: "Academic and professional interests in Information Technology, digital innovation and technology-driven development.",
+
+    focusAreas: [
+        "Youth Empowerment",
+        "Digital Innovation",
+        "Technology Education",
+        "Student Leadership",
+        "Community Development",
+        "Youth Participation in Governance"
+    ],
+
+    slogan: "Empowering Youth Through Leadership and Innovation",
+
+    image: "images/salim-baba.jpeg",
+    email: "icekhidjnd@gmail.com",
+    phone: "0509819598",
+    website: "#",
+    facebook: "#",
+    twitter: "#",
+    instagram: "#",
+    linkedin: "#",
+    tiktok: "#"
+},
+{
+    id: "app134",
+    name: "ISAAC SEDEM AMENUKU",
+    position: "Youth Municipal Chief Executive (MCE)",
+    constituency: "Ketu South",
+    region: "Volta",
+    parliament: "Youth Parliament Ghana",
+    status: "active",
+    ministry: "Ketu South Municipal Assembly",
+    appointmentDate: "To be provided",
+    isMP: false,
+    mpId: null,
+
+    education: "BSc Accounting, University of Professional Studies, Accra (UPSA) — In Progress, expected 2027. Institute of Chartered Accountants, Ghana — In Progress, expected 2027. Bishop Herman College (2022). Tublukope M.A. Basic School.",
+
+    profession: "Accounting",
+
+    experience: "Student governance, financial administration, audit oversight, welfare activities, publicity and community education support.",
+
+    biography: "Isaac Sedem Amenuku was born in 2004 and hails from the Ketu South Constituency in the Volta Region, where he was also raised. He is pursuing a BSc in Accounting at the University of Professional Studies, Accra, alongside professional accounting studies with the Institute of Chartered Accountants, Ghana. He has served in several student leadership capacities at UPSA, including DASA Audit Board Member, Vice Chairman of the Finance Committee of the UPSA Parliament House, Vice Chairman of the DASA Welfare Committee, Board Member of the Professional Christian Union and member of the DASA Publicity Committee. He has also contributed to educational development in his community by supporting scholarship initiatives and the provision of school materials for JHS graduates progressing to senior high school. His achievements include Best Student Tutor at UPSA in 2025, Best Mathematics Teacher in 2024 and Best Graduating Student at Bishop Herman College in 2022. He currently serves as Youth Municipal Chief Executive for Ketu South under Youth Parliament Ghana.",
+
+    vision: "To promote accountable leadership, educational advancement, youth empowerment and inclusive community development in Ketu South.",
+
+    plans: "To support educational opportunities for young people, encourage scholarship initiatives, promote access to learning materials and strengthen youth participation in local governance.",
+
+    contribution: "Participated in scholarship support initiatives and the provision of educational materials for newly graduated JHS students transitioning to senior high school.",
+
+    currentActivities: "Serving as a DASA Audit Board Member and Vice Chairman of the UPSA Parliament House Finance Committee while pursuing accounting studies.",
+
+    leadershipExperience: "DASA Audit Board Member, UPSA (2025–Present); Vice Chairman, Finance Committee, UPSA Parliament House (2025–Present); Vice Chairman, DASA Welfare Committee (2025/2026); Board Member, Professional Christian Union, UPSA (2024–2026); and DASA Publicity Committee Member (2024/2025).",
+
+    professionalExperience: "Academic and professional development in accounting, with ongoing studies at UPSA and the Institute of Chartered Accountants, Ghana.",
+
+    focusAreas: [
+        "Education",
+        "Youth Empowerment",
+        "Financial Accountability",
+        "Community Development",
+        "Scholarship Support",
+        "Youth Participation in Governance"
+    ],
+
+    slogan: "Accountability, Education and Youth Development",
+
+    image: "images/isaac-sedem.jpeg",
+    email: "isaacsedem69@gmail.com",
+    phone: "0550379901",
+    website: "#",
+    facebook: "Isaac Sedem",
+    twitter: "#",
+    instagram: "#",
+    linkedin: "Isaac Sedem",
+    tiktok: "#"
+},
+{
+    id: "app135",
+    name: "BISMARK MONIE LAARE",
+    position: "Municipal Chief Executive (MCE)",
+    constituency: "Ahafo Ano North",
+    region: "Ashanti",
+    parliament: "Youth Parliament Ghana",
+    status: "active",
+    ministry: "Ahafo Ano North Municipal Assembly",
+    appointmentDate: "26 November 2026",
+    isMP: false,
+    mpId: null,
+
+    education: "Geological Engineering, University of Mines and Technology (UMaT), Tarkwa — Undergraduate Degree in Progress, expected 2028. General Science, Aduman Senior High School — WASSCE, 2023. KojoBetiako M/A Junior High School — BECE, 2020.",
+
+    profession: "Aspiring Geological Engineer",
+
+    experience: "Student leadership, committee participation, financial administration, religious organisation and community development interests.",
+
+    biography: "Bismark Monie Laare is a young Ghanaian leader, aspiring Geological Engineer, educator and youth development advocate. He currently serves as Municipal Chief Executive of the Ahafo Ano North Municipal Assembly in the Ashanti Region. He is pursuing an undergraduate degree in Geological Engineering at the University of Mines and Technology (UMaT), Tarkwa, with an expected completion date of 2028. He completed his General Science education at Aduman Senior High School in 2023 and obtained his BECE from KojoBetiako M/A Junior High School in 2020. His leadership experience includes serving as Senior Boys Prefect at junior high school, Dining Hall Prefect and SRC Organising Secretary at Aduman Senior High School, and Organising Secretary of the Assemblies of God Campus Ministry. He is also a member of the TIEN Finance Committee at UMaT. His interests include local governance, youth empowerment, education, environmental sustainability and community development. He is committed to promoting inclusive development, accountability and meaningful youth participation in governance.",
+
+    vision: "To contribute to inclusive and sustainable development in Ahafo Ano North through accountable leadership, educational advancement, youth empowerment and active community participation.",
+
+    plans: "To encourage youth involvement in local governance, support educational advancement, promote environmental awareness, strengthen community engagement and encourage skills development among young people.",
+
+    contribution: "Contributed to student representation, school organisation, religious fellowship activities and university committee responsibilities through various leadership positions.",
+
+    currentActivities: "Serving as Municipal Chief Executive of Ahafo Ano North and pursuing Geological Engineering at UMaT. Also serves as a member of the TIEN Finance Committee.",
+
+    leadershipExperience: "Senior Boys Prefect, KojoBetiako M/A Junior High School; Dining Hall Prefect, Aduman Senior High School; SRC Organising Secretary, Aduman Senior High School; Organising Secretary, Assemblies of God Campus Ministry; and Member, TIEN Finance Committee, UMaT.",
+
+    professionalExperience: "Academic training in General Science and ongoing undergraduate studies in Geological Engineering, with interests in public administration, environmental sustainability and community development.",
+
+    focusAreas: [
+        "Youth Empowerment",
+        "Education",
+        "Local Governance",
+        "Environmental Sustainability",
+        "Community Development",
+        "Skills Development",
+        "Public Administration"
+    ],
+
+    slogan: "Leadership, Accountability and Sustainable Development",
+
+    image: "images/bismark-monie-laare.jpeg",
+    email: "laarebismarkmonie@gmail.com",
+    phone: "0595298665",
+    website: "#",
+    facebook: "Bismark Laare Monie",
+    twitter: "MR_MONIE",
+    instagram: "MR_MONIE",
+    linkedin: "Bismark Monie Laare",
+    tiktok: "#"
+},
+{
+    id: "app136",
+    name: "EMMANUEL FRIMPONG",
+    position: "Youth District Chief Executive (Youth DCE)",
+    constituency: "Techiman North",
+    region: "Bono East",
+    parliament: "Youth Parliament Ghana",
+    status: "active",
+    ministry: "Techiman North District Assembly",
+    appointmentDate: "5 November 2026",
+    isMP: false,
+    mpId: null,
+
+    education: "Bachelor of Technology (BTech) in Procurement and Supply Chain Management, Cape Coast Technical University — In Progress, expected 2029. Nafana Presbyterian Senior High School.",
+
+    profession: "Student — Procurement and Supply Chain Management",
+
+    experience: "Student governance, religious leadership, student representation, youth advocacy and organisational coordination.",
+
+    biography: "Emmanuel Frimpong is a young Ghanaian leader from Aworano in the Techiman North District of the Bono East Region. He is passionate about leadership, youth empowerment, community development and public service. He is currently pursuing a Bachelor of Technology in Procurement and Supply Chain Management at Cape Coast Technical University, with an expected completion year of 2029. During his time at Nafana Presbyterian Senior High School, he served as Head Boy, SRC President and Vice President of the Scripture Union during the 2023/2024 academic year. He also served as Vice President of the National Presbyterian Students Union of Ghana (NUPS-G) and Main Prayer Secretary of Intercessors Prayer Warriors during the same academic year. Currently, he serves as Course Representative for all Level 200 students under TUSEME at Cape Coast Technical University. On 5 November 2026, he was appointed Youth District Chief Executive for Techiman North Constituency under Youth Parliament Ghana. He remains committed to responsible leadership, accountability, youth participation and community transformation.",
+
+    vision: "To promote responsible leadership, youth empowerment, educational advancement and inclusive community development in Techiman North.",
+
+    plans: "To encourage youth participation in governance, promote educational opportunities, strengthen community engagement and support initiatives that advance accountability and local development.",
+
+    contribution: "Contributed to student representation, religious leadership and organisational development through various leadership positions in secondary school and university.",
+
+    currentActivities: "Serving as Youth District Chief Executive for Techiman North and Course Representative for Level 200 students under TUSEME at Cape Coast Technical University.",
+
+    leadershipExperience: "Head Boy, Nafana Presbyterian Senior High School; SRC President, Nafana Presbyterian Senior High School; Vice President, Scripture Union; Vice President, National Presbyterian Students Union of Ghana (NUPS-G); Main Prayer Secretary, Intercessors Prayer Warriors; and Course Representative for Level 200 students under TUSEME, Cape Coast Technical University.",
+
+    professionalExperience: "Academic training in Procurement and Supply Chain Management, with interests in public administration, procurement, governance and community development.",
+
+    focusAreas: [
+        "Youth Empowerment",
+        "Education",
+        "Public Administration",
+        "Procurement and Governance",
+        "Community Development",
+        "Student Representation",
+        "Youth Participation in Governance"
+    ],
+
+    slogan: "Leadership Through Responsibility and Service",
+
+    image: "images/emmanuel-frimpong.jpeg",
+    email: "emmanuelfrimps246@gmail.com",
+    phone: "0247065375",
+    website: "#",
+    facebook: "Immanuel Phimpong",
+    twitter: "@emmanuelfrimps246",
+    instagram: "Manuel Frimps",
+    linkedin: "Mr Emmanuel Frimpong",
+    tiktok: "#"
+},
+{
+    id: "app137",
+    name: "DANIEL KOOMSON",
+    position: "Municipal Chief Executive (MCE)",
+    constituency: "Ahanta West",
+    region: "Western",
+    parliament: "Youth Parliament Ghana",
+    status: "active",
+    ministry: "Ahanta West Municipal Assembly",
+    appointmentDate: "8 October 2026",
+    isMP: false,
+    mpId: null,
+
+    education: "MSc Applied Geophysics, University of Ghana — In Progress, expected completion 2027. BSc Mathematics with Computer Science, University of Ghana — Completed 2025. General Science, Mpohor Senior High School.",
+
+    profession: "Mathematician, Computer Science Graduate and Geophysics Student",
+
+    experience: "Youth development, charity administration, mathematics and science facilitation, school leadership and printing press operations.",
+
+    biography: "Daniel Koomson is a native of Apowa-Takoradi, Ghana, with a passion for science, technology and community development. He is a practical thinker and leader who values finding solutions to everyday challenges. He holds a BSc in Mathematics with Computer Science from the University of Ghana and is currently pursuing an MSc in Applied Geophysics, expected to complete in 2027. His leadership experience includes serving as a high school House Leader and Vice Chairman of the Disciplinary Committee at Lovely Home International School and College, Takoradi. He currently serves as Deputy CEO of the Fie Nhyira Charity Foundation, supporting youth and community development programmes. His professional experience includes working as a Mathematics and Science Facilitator and a Printing Press Operator. He has represented his school twice in the National Science and Maths Quiz and received several Overall Best Student awards in Chemistry, Physics and Elective Mathematics. He also participated in STMIE clinics and school athletics. As Municipal Chief Executive for Ahanta West under Youth Parliament Ghana, he is committed to youth development, education, community engagement and practical solutions to local challenges.",
+
+    vision: "To promote science, technology, education, youth empowerment and sustainable community development in Ahanta West.",
+
+    plans: "To support youth skills development, encourage access to quality education, promote science and technology awareness, strengthen charity initiatives and encourage active community participation.",
+
+    contribution: "Supports youth and community development programmes through his work with the Fie Nhyira Charity Foundation and has contributed to education through mathematics and science facilitation.",
+
+    currentActivities: "Serving as Deputy CEO of the Fie Nhyira Charity Foundation, pursuing an MSc in Applied Geophysics and serving as Municipal Chief Executive for Ahanta West under Youth Parliament Ghana.",
+
+    leadershipExperience: "Deputy CEO, Fie Nhyira Charity Foundation; High School House Leader; and Vice Chairman, Disciplinary Committee, Lovely Home International School and College, Takoradi.",
+
+    professionalExperience: "Mathematics and Science Facilitator, Lovely Home International School and College; Printing Press Operator; and Deputy CEO, Fie Nhyira Charity Foundation.",
+
+    focusAreas: [
+        "Youth Empowerment",
+        "Science and Technology",
+        "Education",
+        "Community Development",
+        "Charity and Social Support",
+        "Skills Development",
+        "Innovation"
+    ],
+
+    slogan: "Science, Innovation and Community Transformation",
+
+    image: "images/daniel-koomson.jpeg",
+    email: "danielkoomson8885@gmail.com",
+    phone: "0557715888",
+    website: "#",
+    facebook: "Solution prime tv",
+    twitter: "#",
+    instagram: "#",
+    linkedin: "Daniel Koomson-MSc",
+    tiktok: "Solution prime.tv"
+},
+{
+    id: "app138",
+    name: "RICHMOND BOTCHWAY",
+    position: "Deputy Minister for the Interior",
+    constituency: "Adenta",
+    region: "Greater Accra",
+    parliament: "Youth Parliament Ghana",
+    status: "active",
+    ministry: "Ministry of the Interior",
+    appointmentDate: "26 September 2026",
+    isMP: false,
+    mpId: null,
+
+    education: "Bachelor of Education (B.Ed.) in Psychology, University of Education, Winneba (UEW) — In Progress, expected completion 2028 (pending confirmation).",
+
+    profession: "Student Leader and Youth Advocate",
+
+    experience: "Student governance, communication, sponsorship mobilisation, electoral administration, institutional review and student representation.",
+
+    biography: "Richmond Botchway is a Ghanaian student leader, youth advocate and aspiring public servant serving as Deputy Minister for the Interior under Youth Parliament Ghana. He is pursuing a Bachelor of Education in Psychology at the University of Education, Winneba. His leadership experience includes serving as a Communication Committee Member of TEIN UEW, Sponsorship Committee Chairperson for GUSSS Hall 1, Deputy Electoral Commissioner of the Students-Counsellors Association of Ghana at UEW, and member of the Judicial Review Board and Sponsorship Committee of the Faculty of Applied Behavioural Science. He is also a member of the 31st SRC Local Assembly and the Student Legal Society at UEW. Through his association with Botchway Cares, he supports student welfare and community development. His interests include youth empowerment, public safety, peacebuilding, conflict prevention, disaster preparedness and responsible citizenship. His leadership philosophy is guided by collectivism, teamwork and the belief that service to humanity is service to God.",
+
+    vision: "To promote public safety awareness, responsible citizenship, peacebuilding and meaningful youth participation in national security and community development.",
+
+    plans: "To encourage youth education on public safety and national security, promote conflict prevention and peacebuilding, support disaster preparedness awareness and strengthen collaboration between young people and communities.",
+
+    contribution: "Contributes to student representation, communication, sponsorship mobilisation, electoral administration and student welfare initiatives through his leadership and committee roles.",
+
+    currentActivities: "Serving as Deputy Minister for the Interior under Youth Parliament Ghana and pursuing a B.Ed. in Psychology at the University of Education, Winneba.",
+
+    leadershipExperience: "Communication Committee Member, TEIN UEW (2026/2027); Sponsorship Committee Chairperson, GUSSS Hall 1; Deputy Electoral Commissioner, Students-Counsellors Association of Ghana, UEW; Judicial Review Board Committee Member, Faculty of Applied Behavioural Science; Sponsorship Committee Member, Faculty of Applied Behavioural Science; Member, 31st SRC Local Assembly, UEW; and Member, Student Legal Society, UEW.",
+
+    professionalExperience: "Academic and leadership experience in psychology, student governance, communication, sponsorship mobilisation and institutional administration.",
+
+    focusAreas: [
+        "Public Safety",
+        "National Security Awareness",
+        "Youth Empowerment",
+        "Peacebuilding",
+        "Conflict Prevention",
+        "Disaster Preparedness",
+        "Responsible Citizenship",
+        "Community Development"
+    ],
+
+    slogan: "Collectivism, Teamwork and Service to Humanity",
+
+    image: "images/richmond-botchway.jpeg",
+    email: "richmondbotchway27@gmail.com",
+    phone: "0507522352",
+    website: "#",
+    facebook: "Richmond Botchway 1",
+    twitter: "@Realestbotchway",
+    instagram: "@botchwaycares",
+    linkedin: "Richmond Botchway",
+    tiktok: "#"
+},
 
 
 ];
