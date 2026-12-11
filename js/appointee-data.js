@@ -7209,7 +7209,7 @@ birthday: "10-14",
 
     slogan: "Leadership, Service and Youth Development",
 
-    image: "images/akyi-benedict-obeng.jpeg",
+    image: "images/akyi.jpeg",
     email: "benedicttakyi522@gmail.com",
     phone: "0599134119",
     website: "#",
