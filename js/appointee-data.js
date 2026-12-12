@@ -7274,6 +7274,118 @@ birthday: "10-14",
     linkedin: "Stephen Kwame Adjei",
     tiktok: "#"
 },
+    {
+    id: "app141",
+    name: "DIVINE OBENASA BOAKYE",
+    position: "Municipal Chief Executive (MCE)",
+    constituency: "Nhyiaeso",
+    region: "Ashanti",
+    parliament: "Youth Parliament Ghana",
+    status: "active",
+    ministry: "Nhyiaeso Municipal Assembly",
+    appointmentDate: "31 October 2026",
+    isMP: false,
+    mpId: null,
+
+    education: "B.A. Political Science, Kwame Nkrumah University of Science and Technology (KNUST) — In Progress, expected completion 2027. Mastercard Foundation Scholar.",
+
+    profession: "Student and Student Leader",
+
+    experience: "Student leadership, peer mentorship, welfare administration, disability inclusion advocacy, foundation leadership and career development advocacy.",
+
+    biography: "Divine Obenasa Boakye is a Ghanaian student leader and Mastercard Foundation Scholar at Kwame Nkrumah University of Science and Technology (KNUST), where he is pursuing a Bachelor of Arts in Political Science, with an expected completion year of 2027. He is passionate about leadership, student development, mentorship and community empowerment. He is the Founder of the DIAS Leadership Foundation and currently serves as President of Peer Mentors, Peer Counselors and PWD Ambassadors under the Mastercard Foundation Scholars Program at KNUST for the 2026/2027 academic year. Previously, he served as Welfare Deputy Chairperson of the Scholars Council for the 2025/2026 academic year. He is also an Ambassador of the Africa Career Network. On 31 October 2026, he was appointed Municipal Chief Executive for the Nhyiaeso Constituency under Youth Parliament Ghana. His leadership interests include youth empowerment, mentorship, welfare, inclusion and leadership development.",
+
+    vision: "To promote inclusive leadership, youth empowerment, student development and meaningful community participation in Nhyiaeso.",
+
+    plans: "To encourage youth participation in governance, strengthen mentorship opportunities, promote disability inclusion, support student welfare and create opportunities for young people to develop leadership skills.",
+
+    contribution: "Contributes to student mentorship, peer counselling, welfare administration and disability inclusion advocacy through leadership roles under the Mastercard Foundation Scholars Program at KNUST.",
+
+    currentActivities: "Pursuing B.A. Political Science at KNUST, serving as President of Peer Mentors, Peer Counselors and PWD Ambassadors under the Mastercard Foundation Scholars Program, and serving as MCE for Nhyiaeso under Youth Parliament Ghana.",
+
+    leadershipExperience: "Founder, DIAS Leadership Foundation; President, Peer Mentors, Peer Counselors and PWD Ambassadors, Mastercard Foundation Scholars Program, KNUST (2026/2027); Welfare Deputy Chairperson, Scholars Council, Mastercard Foundation Scholars Program, KNUST (2025/2026); and Ambassador, Africa Career Network.",
+
+    professionalExperience: "Academic and leadership experience in political science, student welfare, peer mentorship, disability inclusion and youth development.",
+
+    focusAreas: [
+        "Youth Empowerment",
+        "Student Welfare",
+        "Leadership Development",
+        "Peer Mentorship",
+        "Disability Inclusion",
+        "Career Development",
+        "Community Development"
+    ],
+
+    slogan: "Inclusive Leadership, Empowerment and Service",
+
+    image: "images/divine-obenasa-boakye.jpeg",
+    email: "divineboakye2@gmail.com",
+    phone: "+233542899268",
+    website: "#",
+    facebook: "Divine Boakye",
+    twitter: "#",
+    instagram: "#",
+    linkedin: "Divine Boakye",
+    tiktok: "#"
+},
+{
+    id: "app142",
+    name: "EMMANUEL KWAKU SACKEY",
+    position: "Representative, Youth Parliament of Ghana",
+    constituency: "Sunyani West",
+    region: "Bono",
+    parliament: "Youth Parliament Ghana",
+    status: "active",
+    ministry: "Sunyani West Municipal Assembly",
+    appointmentDate: "November 2026",
+    isMP: false,
+    mpId: null,
+
+    education: "PhD in Social Forestry and Environmental Governance, University of Energy and Natural Resources (UENR), 2026. MPhil in Social Forestry and Environmental Governance, UENR, 2021. BSc in Natural Resources Management, UENR, 2018.",
+
+    profession: "Academic, Researcher and Forestry Professional",
+
+    experience: "Academic training and mentorship, research, forestry education, professional development and youth advocacy.",
+
+    biography: "Dr. Emmanuel Kwaku Sackey is a Ghanaian academic, researcher, forestry professional and youth development advocate. He serves at the University of Energy and Natural Resources (UENR), Sunyani, where he trains and mentors the next generation of forestry professionals through innovation, research and technology-driven education. He holds a PhD in Social Forestry and Environmental Governance from UENR, alongside an MPhil in the same field and a BSc in Natural Resources Management. He currently serves as Principal Technician in the Department of Forest Science at UENR. As a representative of the Youth Parliament of Ghana in the Sunyani West Municipal Assembly, he is committed to amplifying the voices of young people and promoting practical solutions to youth unemployment, limited access to opportunities, skills gaps and inadequate youth participation in decision-making. His vision is to transform young people's potential into productivity through mentorship, skills development, entrepreneurship, digital innovation and meaningful civic engagement.",
+
+    vision: "To transform the potential of young people into productivity through mentorship, skills development, entrepreneurship, digital innovation and meaningful participation in governance.",
+
+    plans: "To promote youth skills development, entrepreneurship, digital innovation, green job opportunities, mentorship and inclusive participation in local governance.",
+
+    contribution: "Contributes to forestry education, academic mentorship, research and professional training at UENR while advocating for youth empowerment and inclusive governance.",
+
+    currentActivities: "Serving as Principal Technician in the Department of Forest Science at UENR, Sunyani, and representing the Youth Parliament of Ghana in the Sunyani West Municipal Assembly.",
+
+    leadershipExperience: "Representative, Youth Parliament of Ghana — Sunyani West Municipal Assembly; Academic Mentor and Trainer, University of Energy and Natural Resources.",
+
+    professionalExperience: "Principal Technician, Department of Forest Science, University of Energy and Natural Resources, Sunyani. Academic, research and professional activities in social forestry and environmental governance.",
+
+    focusAreas: [
+        "Youth Empowerment",
+        "Skills Development",
+        "Entrepreneurship",
+        "Digital Innovation",
+        "Green Jobs",
+        "Forestry and Environmental Sustainability",
+        "Inclusive Governance",
+        "Academic Mentorship"
+    ],
+
+    slogan: "Young People Are Partners in Shaping Today's Development",
+
+    image: "images/emmanuel-kwaku-sackey.jpeg",
+    email: "emmanuelksackey@gmail.com",
+    phone: "+233552763304",
+    website: "#",
+    facebook: "emmanuelksackey",
+    twitter: "#",
+    instagram: "emmanuel_kwaku_sackey",
+    linkedin: "https://linkedin.com/in/emmanuelkwakusackey",
+    tiktok: "#"
+},
+
 
 
 
