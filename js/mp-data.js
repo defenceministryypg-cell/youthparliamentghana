@@ -10887,6 +10887,58 @@ parliament: "Youth Parliament Ghana",
     linkedin: "#",
     tiktok: "#"
 },
+  {
+    id: "mp216",
+    name: "MOHAMMED YABDOW",
+    position: "Member of Parliament",
+    constituency: "Gushegu",
+    region: "Northern",
+    parliament: "Youth Parliament Ghana",
+    status: "active",
+
+    education: "Bachelor's Degree in Accounting, University of Cape Coast (2018–2021). HND in Accounting, Tamale Technical University (2013–2016). Business Studies, Gushegu Senior High School (2007–2011).",
+
+    profession: "Accountant, Entrepreneur and Agricultural Aggregator",
+
+    experience: "Business management, agricultural coordination, field operations, public relations, research support, project supervision, community mobilisation and entrepreneurship.",
+
+    biography: "Mohammed Yabdow is an accounting graduate, entrepreneur and youth advocate serving as the Youth Member of Parliament for the Gushegu Constituency under Youth Parliament Ghana. He holds a Bachelor's Degree in Accounting from the University of Cape Coast, obtained between 2018 and 2021, and an HND in Accounting from Tamale Technical University, completed between 2013 and 2016. He also studied Business at Gushegu Senior High School from 2007 to 2011. He is the Chief Executive Officer of Velimnaayabdow Enterprise, where he is involved in business operations and agricultural aggregation. His professional experience spans agricultural coordination, commercial management, field operations, public relations, research, project supervision and community-based programmes. He has worked with organisations and institutions including Empower Farm Ghana Company Limited, GEOP, Pula Advisory Company Limited, WISO, ISSER, the World Food Programme, Broad Spectrum, the Births and Deaths Registry, Volta River Authority and Ghana's immunisation programme. He brings his experience in business, agriculture and community engagement to his role as Youth MP for Gushegu.",
+
+    vision: "To promote youth empowerment, entrepreneurship, agricultural development and meaningful youth participation in governance in the Gushegu Constituency.",
+
+    plans: "To encourage youth entrepreneurship, support agricultural value-chain development, promote opportunities for young people and strengthen community participation in local development.",
+
+    contribution: "Contributes to agricultural and business development through enterprise management, farmer coordination, agricultural aggregation and community-based professional activities.",
+
+    currentActivities: "Serving as Youth Member of Parliament for Gushegu and Chief Executive Officer of Velimnaayabdow Enterprise, with involvement in agricultural aggregation.",
+
+    leadershipExperience: "Youth Member of Parliament for Gushegu Constituency; Chief Executive Officer, Velimnaayabdow Enterprise; Public Relations Officer, WISO; and Commercial Manager/Farmer Coordinator, Empower Farm Ghana Company Limited.",
+
+    professionalExperience: "Commercial Manager/Farmer Coordinator, Empower Farm Ghana Company Limited; Field Officer, GEOP; Field Officer, Pula Advisory Company Limited; Public Relations Officer, WISO; CBA, Simba GHHA; research-related work with ISSER; work with the World Food Programme; Supervisor, Broad Spectrum; and engagements with the Births and Deaths Registry, Volta River Authority (Wa, Upper West Region) and Ghana's immunisation programme in Gushegu.",
+
+    focusAreas: [
+        "Youth Empowerment",
+        "Agricultural Development",
+        "Entrepreneurship",
+        "Business Development",
+        "Farmer Support",
+        "Community Development",
+        "Youth Participation in Governance"
+    ],
+
+    slogan: "Empowering Youth Through Enterprise and Agriculture",
+
+    image: "images/mohammed-yabdow.jpeg",
+    email: "mohammedyabdow@gmail.com",
+    phone: "0547848670",
+    website: "#",
+    facebook: "muhammedyabdow",
+    twitter: "#",
+    instagram: "#",
+    linkedin: "#",
+    tiktok: "#"
+},
+
 
 
 ];
