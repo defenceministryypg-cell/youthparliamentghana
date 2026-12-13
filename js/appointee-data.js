@@ -1684,7 +1684,7 @@ region: "Ashanti",
     constituency: "Suhum Constituency",
     region: "Eastern",
     appointmentDate: "26th September,2026.",
-     status: "inactive",
+     status: "active",
     isMP: true,
 
     education:
@@ -4120,7 +4120,7 @@ birthday: "10-14",
     constituency: "Bantama",
     region: "Ashanti",
     parliament: "Youth Parliament Ghana",
-    status: "inactive",
+    status: "active",
 
     ministry: "Kumasi Metropolitan Assembly",
     appointmentDate: "7th October, 2026",
@@ -5433,7 +5433,7 @@ birthday: "10-14",
 
     tiktok: "Umar Zelia"
 },
-    {
+{
     id: "app105",
     name: "RAFIATU ISSAHAKU",
     position: "Regional Representative for Women Empowerment and Girl Child Education",
@@ -6583,7 +6583,7 @@ birthday: "10-14",
     linkedin: "#",
     tiktok: "#"
 },
-    {
+{
     id: "app129",
     name: "SHADRACK AKWASI NYANTAKYI",
     position: "District Chief Executive (DCE)",
@@ -6835,7 +6835,7 @@ birthday: "10-14",
     linkedin: "Adibem Felicia",
     tiktok: "#"
 },
-    {
+{
     id: "app133",
     name: "SALIM BABA NDEBUGRI",
     position: "Municipal Chief Executive (MCE)",
@@ -7164,7 +7164,7 @@ birthday: "10-14",
     linkedin: "Richmond Botchway",
     tiktok: "#"
 },
-    {
+{
     id: "app139",
     name: "TAKYI BENEDICT OBENG",
     position: "Municipal Chief Executive (MCE)",
@@ -7219,7 +7219,7 @@ birthday: "10-14",
     linkedin: "#",
     tiktok: "#"
 },
-    {
+{
     id: "app140",
     name: "STEPHEN KWAME ADJEI",
     position: "District Chief Executive (DCE)",
@@ -7274,7 +7274,7 @@ birthday: "10-14",
     linkedin: "Stephen Kwame Adjei",
     tiktok: "#"
 },
-    {
+{
     id: "app141",
     name: "DIVINE OBENASA BOAKYE",
     position: "Municipal Chief Executive (MCE)",
@@ -7385,9 +7385,338 @@ birthday: "10-14",
     linkedin: "https://linkedin.com/in/emmanuelkwakusackey",
     tiktok: "#"
 },
+{
+    id: "app143",
+    name: "GYATO M-MEB OBED",
+    position: "Municipal Chief Executive (MCE)",
+    constituency: "Nkwanta South",
+    region: "Oti",
+    parliament: "Youth Parliament Ghana",
+    status: "active",
+    ministry: "Nkwanta South Municipal Assembly",
+    appointmentDate: "To be provided",
+    isMP: false,
+    mpId: null,
 
+    education: "BSc Chemistry, Kwame Nkrumah University of Science and Technology (KNUST) — In Progress (2026–Present). General Science, St. Mary's Minor Seminary and Senior High School, Lolobi (2021–2022). Certificate in Business Management and Digital Marketing, Phoenix — One-year programme. Basic Education Certificate Examination (BECE), 2020.",
 
+    profession: "Entrepreneur, Digital Marketer, Author and Chemistry Student",
 
+    experience: "Entrepreneurship, digital marketing, agricultural enterprise, authorship, public speaking, youth mentorship, book retailing and volunteer science tutoring.",
+
+    biography: "Hon. Gyato M-Meb Obed is a Ghanaian author, entrepreneur, youth leader and Chemistry student at Kwame Nkrumah University of Science and Technology (KNUST), hailing from Nkwanta South in the Oti Region. He is an alumnus of St. Mary's Minor Seminary and Senior High School, Lolobi. He is the Founder of AfroProsperity and Anchor of Africa Academy, and Co-founder of Grin Land Farms. He is passionate about agriculture, Pan-Africanism, leadership, education and wealth creation. He is the author of 'Reality After School (The African Version)' and 'The African Illusion'. His experiences include serving as a panelist at the KNUST Student Parliament, volunteering as a Chemistry and Physics tutor, retailing personal development books and participating as a mentee in the PLO Lumumba Foundation of African Leadership. He also holds a one-year certificate in Business Management and Digital Marketing from Phoenix. As Municipal Chief Executive for Nkwanta South under Youth Parliament Ghana, he is committed to inspiring young Africans to become thinkers, builders and agents of transformation.",
+
+    vision: "To inspire and empower young people to become innovative thinkers, entrepreneurs and active contributors to Africa's development through education, leadership and wealth creation.",
+
+    plans: "To encourage youth entrepreneurship, promote agricultural development, support educational advancement, strengthen leadership and mentorship opportunities, and promote digital skills and innovation.",
+
+    contribution: "Contributes to youth development through entrepreneurship, volunteer science tutoring, personal development book retailing, public speaking and agricultural initiatives.",
+
+    currentActivities: "Pursuing BSc Chemistry at KNUST, leading AfroProsperity and Anchor of Africa Academy, and serving as Municipal Chief Executive for Nkwanta South under Youth Parliament Ghana.",
+
+    leadershipExperience: "Founder and CEO, AfroProsperity; Founder, Anchor of Africa Academy; Co-founder, Grin Land Farms; Panelist, KNUST Student Parliament; and Mentee, PLO Lumumba Foundation of African Leadership.",
+
+    professionalExperience: "Entrepreneur and digital marketer; author of 'Reality After School (The African Version)' and 'The African Illusion'; retailer of personal development books; and volunteer Chemistry and Physics tutor.",
+
+    focusAreas: [
+        "Youth Empowerment",
+        "Entrepreneurship",
+        "Agricultural Development",
+        "Pan-Africanism",
+        "Education",
+        "Digital Innovation",
+        "Leadership Development",
+        "Wealth Creation"
+    ],
+
+    slogan: "Inspiring African Youth to Think, Build and Transform",
+
+    image: "images/gyato-m-meb-obed.jpeg",
+    email: "possiblegyatommebobed@gmail.com",
+    phone: "0548108771 / 0539678618",
+    website: "#",
+    facebook: "Gyato possible",
+    twitter: "possible the pan African son",
+    instagram: "possible pan-African son",
+    linkedin: "Possible Pan-African Son",
+    tiktok: "#"
+},
+{
+    id: "app144",
+    name: "SAMUEL AWOBA",
+    position: "Municipal Chief Executive (MCE)",
+    constituency: "Mfantseman",
+    region: "Central",
+    parliament: "Youth Parliament Ghana",
+    status: "active",
+    ministry: "Mfantseman Municipal Assembly",
+    appointmentDate: "31 October 2026",
+    isMP: false,
+    mpId: null,
+
+    education: "BSc Geomatic Engineering, University of Mines and Technology (UMaT), Essikado Campus — In Progress, expected completion 2028.",
+
+    profession: "Geomatic Engineering Student, Student Leader and Educational Content Curator",
+
+    experience: "Student leadership, project management, workshop coordination, professional association coordination, public relations, digital education and community development.",
+
+    biography: "Samuel Awoba is a Geomatic Engineering student at the University of Mines and Technology (UMaT), Essikado Campus, Ghana. He is passionate about leadership, youth development, education, public speaking, community service and using technology to address real-world challenges. He currently serves as President of YouthMappers at UMaT-SRID and President of the Anomabo Anglican Child Development Centre (AACDC). His previous leadership roles include Project Manager of YouthMappers, Workshop and Skills Development Team Leader of the Geomatic Engineering Students Association (GESA), and Geomatic Engineering Coordinator for the Ghana Institution of Engineering (GhIE). He has also served in leadership capacities with the West African Institute of Mining, Metallurgy and Petroleum (WAIMM), Rotaract Club of UMaT Essikado Campus, Tertiary Minds Ghana and TEIN. Beyond campus leadership, Samuel established SamuelAwoba.Edu, an educational content-curation platform on TikTok that shares learning techniques, memory improvement strategies and educational resources. At the time of his profile submission, the platform had approximately 29,900 followers and 128,800 likes, with one video exceeding 1.3 million views. He aspires to become a Mine Surveyor, GIS Analyst and Remote Sensing Analyst. He currently serves as Municipal Chief Executive representing Mfantseman under Youth Parliament Ghana, with a commitment to youth empowerment, accessible education, innovation and community development.",
+
+    vision: "To promote youth empowerment, accessible education, technological innovation and meaningful youth participation in local governance and community development.",
+
+    plans: "To encourage educational development, promote digital learning, strengthen youth leadership and mentorship, support skills development and encourage the application of technology to community challenges.",
+
+    contribution: "Established SamuelAwoba.Edu to share educational resources and learning strategies with students. Also contributes to student development, professional awareness and community service through various leadership positions.",
+
+    currentActivities: "Serving as Municipal Chief Executive for Mfantseman under Youth Parliament Ghana, President of YouthMappers at UMaT-SRID, President of AACDC and educational content curator through SamuelAwoba.Edu.",
+
+    leadershipExperience: "President, YouthMappers at UMaT-SRID; Former Project Manager, YouthMappers; President, Anomabo Anglican Child Development Centre; Workshop and Skills Development Team Leader, GESA; Geomatic Engineering Coordinator, GhIE; Geomatic Engineering Coordinator, WAIMM; Club Foundation Chair, Rotaract Club of UMaT Essikado Campus; Public Relations Officer, Tertiary Minds Ghana, UMaT-SRID Campus; and Secretary, Communication Committee, TEIN, UMaT Essikado Campus.",
+
+    professionalExperience: "Educational Content Curator, SamuelAwoba.Edu; Project Manager, YouthMappers at UMaT-SRID; and coordinator for professional and student development activities involving GESA, GhIE and WAIMM. Completed an online Project Management course and received a YouthMappers certificate.",
+
+    focusAreas: [
+        "Youth Empowerment",
+        "Education and Digital Learning",
+        "Geospatial Technology",
+        "Mine Surveying",
+        "GIS and Remote Sensing",
+        "Skills Development",
+        "Innovation",
+        "Community Development",
+        "Youth Leadership"
+    ],
+
+    slogan: "Empowering Young People Through Education, Technology and Leadership",
+
+    image: "images/samuel-awoba.jpeg",
+    email: "samuelawoba5@gmail.com",
+    phone: "0256963981",
+    website: "#",
+    facebook: "#",
+    twitter: "#",
+    instagram: "samuel_awoba",
+    linkedin: "Samuel Awoba",
+    tiktok: "@samuel_awoba.edu"
+},
+{
+    id: "app145",
+    name: "ANOE AUSTIN KWABENA",
+    position: "Regional Representative",
+    constituency: "Suaman",
+    region: "Western North",
+    parliament: "Youth Parliament Ghana",
+    status: "active",
+    ministry: "Suaman District Assembly",
+    appointmentDate: "To be provided",
+    isMP: false,
+    mpId: null,
+
+    education: "Bachelor of Technology (BTech) in Medical Laboratory Science, Koforidua Technical University — In Progress.",
+
+    profession: "Student, Christian Minister and Youth Development Advocate",
+
+    experience: "Ministry leadership, youth mentorship, educational support, community service and foundation management.",
+
+    biography: "Anoe Austin Kwabena is a Ghanaian young leader, Christian minister and youth development advocate passionate about service, leadership and societal transformation. He is currently pursuing a Bachelor of Technology in Medical Laboratory Science at Koforidua Technical University. He is the Founder and CEO of AUSTIN'S GENERATION MINISTRY and AUSTIN'S GENERATION FOUNDATION, through which he promotes spiritual development, youth empowerment and community service. His interests include youth mentorship, educational support, community development and initiatives that improve lives. His contributions include promoting biblical education, encouraging youth development and supporting educational needs. Through his leadership and ministry responsibilities, he seeks to inspire young people and contribute positively to society. He serves as Regional Representative for Suaman under Youth Parliament Ghana.",
+
+    vision: "To promote youth empowerment, educational advancement, spiritual growth and community development through responsible leadership and service.",
+
+    plans: "To encourage youth mentorship, support educational initiatives, promote community service and create opportunities for young people to develop their leadership potential.",
+
+    contribution: "Established AUSTIN'S GENERATION MINISTRY and AUSTIN'S GENERATION FOUNDATION to promote biblical education, youth development and educational support.",
+
+    currentActivities: "Pursuing BTech Medical Laboratory Science at Koforidua Technical University and leading AUSTIN'S GENERATION MINISTRY and AUSTIN'S GENERATION FOUNDATION.",
+
+    leadershipExperience: "Founder and CEO, AUSTIN'S GENERATION MINISTRY; Founder and CEO, AUSTIN'S GENERATION FOUNDATION.",
+
+    professionalExperience: "Academic training in Medical Laboratory Science, alongside ministry leadership, youth mentorship and community development activities.",
+
+    focusAreas: [
+        "Youth Empowerment",
+        "Education",
+        "Spiritual Development",
+        "Community Service",
+        "Youth Mentorship",
+        "Leadership Development",
+        "Educational Support"
+    ],
+
+    slogan: "Inspiring Youth Through Faith, Leadership and Service",
+
+    image: "images/anoe-austin-kwabena.jpeg",
+    email: "anoekwabena11@gmail.com",
+    phone: "0247500724",
+    website: "#",
+    facebook: "AUSTIN'S GENERATION MINISTRY",
+    twitter: "#",
+    instagram: "@austingeneration",
+    linkedin: "#",
+    tiktok: "AUSTIN'S GENERATION"
+},
+{
+    id: "app146",
+    name: "FLOYD AGGYEI",
+    position: "District Chief Executive",
+    constituency: "Gomoa East",
+    region: "Central",
+    parliament: "Youth Parliament Ghana",
+    status: "active",
+    ministry: "Gomoa East District Assembly",
+    appointmentDate: "5 October 2026",
+    isMP: false,
+    mpId: null,
+
+    education: "Currently pursuing Robotics Engineering and Artificial Intelligence at the University of Mines and Technology (UMaT), Tarkwa. Attended St. Augustine's College, Cape Coast, and Archfield School. Completed a one-year certificate programme at Merkot Health College, Kasoa, and a Health and Safety Certificate programme at UMaT. Exact certificate titles and completion dates not provided.",
+
+    profession: "Student and emerging Robotics Engineering and Artificial Intelligence professional",
+
+    experience: "Former Chief Whip and Marshal of the University Parliament at UMaT; First Advisor to the Office of the Speaker; Class Sports Representative and former Class Coach for Robotics Engineering and Artificial Intelligence; former Entertainment Prefect and Live Band Representative to the SRC at St. Augustine's College.",
+
+    biography: "Floyd Aggyei is a Ghanaian youth leader, student activist and emerging technology professional with interests in public service, youth empowerment, education, innovation and community development. His leadership journey includes active participation in student representation and parliamentary activities at the University of Mines and Technology (UMaT), Tarkwa, where he gained experience in student governance, legislative administration, coordination and advocacy. He is currently pursuing Robotics Engineering and Artificial Intelligence at UMaT. Beyond academics, he founded Ace with Floyd, an academic support initiative, and serves as Project Manager of Robo Hub, a technology-focused group. He believes leadership is demonstrated through service, responsibility, accountability and a commitment to the progress of others.",
+
+    vision: "To promote accountable leadership, youth empowerment, educational development and innovation while supporting sustainable community development in Gomoa East.",
+
+    plans: "To encourage youth participation in community development, strengthen educational support initiatives, promote technology and innovation, and create opportunities for young people to contribute meaningfully to local development.",
+
+    contribution: "Founded Ace with Floyd, an academic support initiative that provides students with opportunities to seek academic assistance and participate in tutorial activities. Also contributes to Robo Hub as Project Manager, supporting technology-focused initiatives and innovation.",
+
+    currentActivities: "Serves as District Chief Executive of Gomoa East in the Youth Parliament of Ghana; Project Manager of Robo Hub; and founder of Ace with Floyd.",
+
+    leadershipExperience: "Chief Whip, University Parliament, UMaT; Marshal, University Parliament, UMaT; First Advisor to the Office of the Speaker, University Parliament, UMaT; Class Sports Representative and former Class Coach, Robotics Engineering and Artificial Intelligence class, UMaT; former Entertainment Prefect and Live Band Representative to the SRC, St. Augustine's College.",
+
+    professionalExperience: "Project Manager, Robo Hub; Founder, Ace with Floyd.",
+
+    focusAreas: [
+        "Youth Empowerment",
+        "Education and Academic Support",
+        "Robotics and Artificial Intelligence",
+        "Technology and Innovation",
+        "Community Development",
+        "Public Service and Accountability"
+    ],
+
+    slogan: "Leadership through service, responsibility and innovation.",
+
+    image: "images/floyd-aggyei.jpeg",
+    email: "floydafgyei@gmail.com",
+    phone: "0536027912",
+    website: "#",
+    facebook: "#",
+    twitter: "#",
+    instagram: "#",
+    linkedin: "#",
+    tiktok: "#"
+},
+{
+    id: "app147",
+    name: "SAMUEL KWASI OBENG",
+    position: "District Chief Executive",
+    constituency: "Upper Denkyira West",
+    region: "Central",
+    parliament: "Youth Parliament Ghana",
+    status: "active",
+    ministry: "Upper Denkyira West District Assembly",
+    appointmentDate: "16 October 2026",
+    isMP: false,
+    mpId: null,
+
+    education: "Bachelor of Science (BSc) Psychology, University of Cape Coast (UCC) — currently pursuing, expected completion in 2028. Obuasi Senior High Technical School — completed secondary education in 2023.",
+
+    profession: "Public Service, Governance and Psychology",
+
+    experience: "District Chief Executive, Upper Denkyira West District (appointed 16 October 2026). Standard Quality Assurance Trainee, Ghana Tourism Authority, Kumasi (August 2025), supporting quality assurance activities, monitoring and evaluation, organisational record-keeping and institutional objectives.",
+
+    biography: "Hon. Samuel Kwasi Obeng is a young Ghanaian public servant with a passion for leadership, public service, youth empowerment and community development. Born on 5 January 2003 at Diaso Bethlehem in the Central Region of Ghana, he is interested in contributing to society and creating meaningful opportunities for others. He currently serves as District Chief Executive for the Upper Denkyira West District under the Youth Parliament of Ghana. He is pursuing a Bachelor of Science in Psychology at the University of Cape Coast. His interests include governance, human development, youth participation, educational advancement, entrepreneurship and community transformation. His leadership philosophy is guided by integrity, humility, accountability, discipline and service to society.",
+
+    vision: "To contribute to building a progressive and inclusive society where every individual has the opportunity to develop and contribute to national growth.",
+
+    plans: "Promote youth empowerment and employment opportunities, support quality education and skills development, encourage entrepreneurship, advance community infrastructure and social development, strengthen accountability and effective local governance, and promote community participation and social welfare.",
+
+    contribution: "His academic journey, professional exposure and commitment to public service reflect his interest in leadership and social development. He is focused on contributing to initiatives that promote youth participation, educational advancement and community development.",
+
+    currentActivities: "District Chief Executive, Upper Denkyira West District, Youth Parliament Ghana; currently pursuing BSc Psychology at the University of Cape Coast.",
+
+    leadershipExperience: "District Chief Executive, Upper Denkyira West District; leadership and community engagement interests in youth empowerment, community mobilisation, educational advancement, entrepreneurship, skills development and social welfare.",
+
+    professionalExperience: "Standard Quality Assurance Trainee, Ghana Tourism Authority, Kumasi (August 2025). Responsibilities included supporting quality assurance activities, monitoring and evaluation, maintaining organisational records and collaborating with colleagues to achieve institutional objectives.",
+
+    focusAreas: [
+        "Youth Empowerment and Employment",
+        "Quality Education and Skills Development",
+        "Community Infrastructure",
+        "Entrepreneurship and Economic Advancement",
+        "Accountability and Local Governance",
+        "Community Participation",
+        "Social Welfare and Development"
+    ],
+
+    slogan: "Leadership | Integrity | Service | Development",
+
+    image: "images/samuel-kwasi-obeng.jpeg",
+    email: "obengsamuelkwasi27@gmail.com",
+    phone: "0541250693",
+    website: "#",
+    facebook: "#",
+    twitter: "#",
+    instagram: "#",
+    linkedin: "#",
+    tiktok: "#"
+},
+{
+    id: "app148",
+    name: "BELIEVE TEVI",
+    position: "District Chief Executive",
+    constituency: "Bosome-Freho",
+    region: "Ashanti",
+    parliament: "Youth Parliament Ghana",
+    status: "active",
+    ministry: "Bosome-Freho District Assembly",
+    appointmentDate: "5 November 2026",
+    isMP: false,
+    mpId: null,
+
+    education: "Currently pursuing HND Automotive Engineering at Kumasi Technical University, expected completion in 2027. Studied Automobile Engineering at EJURAMAN ICCES (2022–2024) and Motor Vehicle Mechanics at Kumasi Vocational Training Institute (2017–2019).",
+
+    profession: "Automotive Engineering, Technical Services and Entrepreneurship",
+
+    experience: "Organizer, Automotive and Agricultural Mechanization Engineering Students Association (AAESA), Kumasi Technical University; Secretary, Landlords Association; Assistant Financial Secretary, Evangelical Presbyterian Church, Ghana; Participant, YOUSTART Entrepreneurship Programme; Retail Sales Associate, King George Enterprise; Gearbox Technician Apprentice, Gearbox Doctor; Motor Vehicle Mechanic Trainee, Kumasi Vocational Training Institute; Automobile Engineering Trainee, EJURAMAN ICCES.",
+
+    biography: "Believe Tevi is a young Ghanaian leader, Automotive Engineering student and emerging entrepreneur with interests in youth empowerment, technical education, entrepreneurship and community development. Born in Moshie Zongo, Kumasi, he hails from Denu in the Volta Region. He is currently pursuing an HND in Automotive Engineering at Kumasi Technical University, following earlier technical training in Motor Vehicle Mechanics and Automobile Engineering. Alongside his studies, he has gained practical experience through retail work and an apprenticeship in gearbox technology. He is also developing his entrepreneurial interests through ManBelieve Group of Companies, a multi-product retail and trading company. In leadership and service, he serves as Organizer of AAESA at Kumasi Technical University and has undertaken administrative and financial responsibilities in community and religious settings. Appointed DCE representing Bosome-Freho in the Youth Parliament of Ghana on 5 November 2026, he is committed to listening to young people and supporting practical approaches to local development. His leadership is guided by service, accountability and meaningful action.",
+
+    vision: "A Bosome-Freho where no young person will have to leave home to build their future. He envisions a district where young people have skills, employment or self-employment opportunities, and a meaningful voice in local development.",
+
+    plans: "Promote employment linkages through TVET, apprenticeships and short technical training courses in mechanical, electrical, information technology and other skills. Encourage youth participation in agribusiness through training, mentoring and support for production and processing enterprises. Establish structures for young people to have a voice in the District Assembly, in collaboration with Youth MP George Opuni Acheapong. Encourage education, sports, volunteering and community service while discouraging drug abuse and illegal mining. Commit to listening to the youth, planning with them, implementing initiatives and reporting back to them.",
+
+    contribution: "Serves as AAESA Organizer and has contributed through community and church leadership roles. Participated in the YOUSTART Entrepreneurship Programme and was appointed DCE for Bosome-Freho in the Youth Parliament of Ghana. His business initiative, ManBelieve Group of Companies, reflects his interest in entrepreneurship and trading.",
+
+    currentActivities: "District Chief Executive representing Bosome-Freho in the Youth Parliament of Ghana; HND Automotive Engineering student at Kumasi Technical University; Organizer of AAESA; developing ManBelieve Group of Companies.",
+
+    leadershipExperience: "Organizer, Automotive and Agricultural Mechanization Engineering Students Association (AAESA), Kumasi Technical University; Secretary, Landlords Association; Assistant Financial Secretary, Evangelical Presbyterian Church, Ghana.",
+
+    professionalExperience: "Retail Sales Associate, King George Enterprise; Gearbox Technician Apprentice, Gearbox Doctor; Motor Vehicle Mechanic Trainee, Kumasi Vocational Training Institute; Automobile Engineering Trainee, EJURAMAN ICCES; Participant, YOUSTART Entrepreneurship Programme.",
+
+    focusAreas: [
+        "Youth Employment and Skills Development",
+        "TVET and Apprenticeships",
+        "Agribusiness and Entrepreneurship",
+        "Youth Participation in Local Governance",
+        "Education and Sports",
+        "Community Development",
+        "Volunteering and Social Responsibility"
+    ],
+
+    slogan: "Dream It. Believe It. Achieve It.",
+
+    image: "images/believe-tevi.jpeg",
+    email: "believetevi17@gmail.com",
+    phone: "+233592980691",
+    website: "#",
+    facebook: "@believetevi",
+    twitter: "@believetevi",
+    instagram: "@believetevi",
+    linkedin: "https://www.linkedin.com/in/believetevi",
+    tiktok: "#"
+},
 
 ];
 // Make appointee records accessible to the birthday system
