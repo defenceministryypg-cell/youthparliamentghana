@@ -44,7 +44,7 @@ website: "#"
   {
     id: "mp002",
     name: "DENNIS TACHUM",
-    position: "Youth Member of Parliament",
+    position: "Member of Parliament",
     constituency: "Krachi West Constituency",
     region: "Oti Region",
     parliament: "Youth Parliament Ghana",
