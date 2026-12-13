@@ -1684,7 +1684,7 @@ region: "Ashanti",
     constituency: "Suhum Constituency",
     region: "Eastern",
     appointmentDate: "26th September,2026.",
-     status: "active",
+     status: "inactive",
     isMP: true,
 
     education:
