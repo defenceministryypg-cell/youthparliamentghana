@@ -4120,7 +4120,7 @@ birthday: "10-14",
     constituency: "Bantama",
     region: "Ashanti",
     parliament: "Youth Parliament Ghana",
-    status: "active",
+    status: "inactive",
 
     ministry: "Kumasi Metropolitan Assembly",
     appointmentDate: "7th October, 2026",
