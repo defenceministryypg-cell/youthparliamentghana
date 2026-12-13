@@ -7652,7 +7652,7 @@ birthday: "10-14",
 
     slogan: "Leadership | Integrity | Service | Development",
 
-    image: "images/samuel-kwasi-obeng.jpeg",
+    image: "images/samuel-kwasi.jpeg",
     email: "obengsamuelkwasi27@gmail.com",
     phone: "0541250693",
     website: "#",
