@@ -7937,6 +7937,227 @@ birthday: "10-14",
     linkedin: "Innocent Ohene",
     tiktok: "#"
 },
+    {
+    id: "app153",
+    name: "AKUAMOAH EMMANUEL",
+    position: "District Chief Executive",
+    constituency: "Bume",
+    region: "Oti",
+    parliament: "Youth Parliament Ghana",
+    status: "active",
+    ministry: "Bume District Assembly",
+    appointmentDate: "13 December 2026",
+    isMP: false,
+    mpId: null,
+
+    education: "Automotive Engineering, Kumasi Technical University — currently pursuing (2025–present). General Science, Uncle Rich Senior High School — WASSCE (2022–2025). Basic Education, Global Evangelical Basic School, Hohoe (2020–2021).",
+
+    profession: "Automotive Engineering Student and Aspiring Automotive Engineer",
+
+    experience: "Treasurer, Automotive and Agricultural Mechanization Engineering Students Association (AAESA); Chaplain, Global Evangelical Basic School; Automobile Mechanic Assistant, Alabato Auto Workshop, Hohoe.",
+
+    biography: "Akuamoah Emmanuel is a young Ghanaian leader from the Oti Region with a strong passion for leadership, youth empowerment and community development. He believes in giving young people opportunities to participate in decision-making and contribute meaningfully to national development. He is currently pursuing Automotive Engineering at Kumasi Technical University, having previously studied General Science at Uncle Rich Senior High School. He has practical experience in automobile servicing and maintenance through his work at Alabato Auto Workshop in Hohoe. His leadership and service experience includes serving as Treasurer of the Automotive and Agricultural Mechanization Engineering Students Association (AAESA) and Chaplain at Global Evangelical Basic School. Appointed District Chief Executive for Bume in the Youth Parliament of Ghana on 13 December 2026, he is committed to responsible leadership, teamwork, effective representation and community development.",
+
+    vision: "To promote youth empowerment, responsible leadership and community development by creating opportunities for young people to participate meaningfully in decision-making and contribute to national development.",
+
+    plans: "Encourage youth participation in local governance, promote technical and vocational skills development, support educational opportunities, strengthen community engagement and advocate initiatives that create opportunities for young people.",
+
+    contribution: "Served as Treasurer of the Automotive and Agricultural Mechanization Engineering Students Association (AAESA), Chaplain at Global Evangelical Basic School and Automobile Mechanic Assistant at Alabato Auto Workshop, Hohoe.",
+
+    currentActivities: "District Chief Executive representing Bume in the Youth Parliament of Ghana; Automotive Engineering student at Kumasi Technical University; Chaplain at Global Evangelical Basic School.",
+
+    leadershipExperience: "Treasurer, Automotive and Agricultural Mechanization Engineering Students Association (AAESA); Chaplain, Global Evangelical Basic School.",
+
+    professionalExperience: "Automobile Mechanic Assistant, Alabato Auto Workshop, Hohoe, with practical experience in automobile servicing and maintenance.",
+
+    focusAreas: [
+        "Youth Empowerment",
+        "Technical and Vocational Education",
+        "Automotive Engineering",
+        "Skills Development",
+        "Youth Participation in Governance",
+        "Education",
+        "Community Development",
+        "Responsible Leadership"
+    ],
+
+    slogan: "Leadership, teamwork and meaningful youth participation.",
+
+    image: "images/akuamoah-emmanuel.jpeg",
+    email: "akuamoahemmanuel264@gmail.com",
+    phone: "+233595519350",
+    website: "#",
+    facebook: "Akuamoah Emmanuel",
+    twitter: "#",
+    instagram: "@akuamoahemmanuel41",
+    linkedin: "#",
+    tiktok: "#"
+},
+{
+    id: "app154",
+    name: "BERNICE BLESSING MAAME ESI DWAMENA",
+    position: "Municipal Chief Executive",
+    constituency: "Weija-Gbawe",
+    region: "Greater Accra",
+    parliament: "Youth Parliament Ghana",
+    status: "active",
+    ministry: "Weija-Gbawe Municipal Assembly",
+    appointmentDate: "13 December 2026",
+    isMP: false,
+    mpId: null,
+
+    education: "Bachelor of Arts (BA) Publishing Studies, Kwame Nkrumah University of Science and Technology (KNUST) — currently in progress. Attended Holy Child Senior High School, Cape Coast; Kasoa Republic Academy, Obom Road; and Johanna's Education Centre, Salvation, Accra. Exact completion years for previous institutions were not provided.",
+
+    profession: "Publishing Studies Student",
+
+    experience: "Prefect, Junior High School; Percussion Officer, Regimental Band, Holy Child Senior High School; Deputy Organising Head, Ghana Association of Publishing Students (GAPSA), KNUST; Deputy Head of Media, Youth Parliament Ghana; Member, Majority Caucus, KNUST Students' Parliament House.",
+
+    biography: "Bernice Blessing Maame Esi Dwamena is a Ghanaian student leader and Publishing Studies undergraduate at Kwame Nkrumah University of Science and Technology (KNUST). Born in Takoradi, Ghana, she spent approximately eleven years in Accra before relocating to Kasoa, where she has lived for the past eight years. Her experiences across these communities have contributed to shaping her outlook, personal values and appreciation of diverse communities. She demonstrated leadership qualities from her early academic years, serving as a prefect during her Junior High School education and later as a Percussion Officer in the Regimental Band at Holy Child Senior High School. She currently serves as Deputy Organising Head of the Ghana Association of Publishing Students at KNUST, Deputy Head of Media for Youth Parliament Ghana and a member of the Majority Caucus of the KNUST Students' Parliament House. She was recognised as the Best Publishing Studies Student at Level 100 at KNUST. Appointed Municipal Chief Executive representing Weija-Gbawe in Youth Parliament Ghana, she is committed to responsible leadership, youth representation and effective participation in governance.",
+
+    vision: "To promote inclusive youth representation, responsible leadership and meaningful participation of young people in community development and decision-making.",
+
+    plans: "Encourage youth participation in local governance, strengthen communication between young people and leadership, promote educational development and support initiatives that advance youth empowerment and community engagement.",
+
+    contribution: "Recognised as the Best Publishing Studies Student at Level 100 at KNUST. Has contributed to student leadership through roles in GAPSA, the Youth Parliament Ghana media team and the KNUST Students' Parliament House.",
+
+    currentActivities: "Municipal Chief Executive representing Weija-Gbawe in Youth Parliament Ghana; Publishing Studies student at KNUST; Deputy Organising Head of GAPSA; Deputy Head of Media, Youth Parliament Ghana; Member of the Majority Caucus, KNUST Students' Parliament House.",
+
+    leadershipExperience: "Prefect, Junior High School; Percussion Officer, Regimental Band, Holy Child Senior High School; Deputy Organising Head, Ghana Association of Publishing Students (GAPSA), KNUST; Deputy Head of Media, Youth Parliament Ghana; Member, Majority Caucus, KNUST Students' Parliament House.",
+
+    professionalExperience: "Currently pursuing undergraduate studies in Publishing Studies at KNUST while serving as Municipal Chief Executive in Youth Parliament Ghana. No separate professional employment experience provided.",
+
+    focusAreas: [
+        "Youth Empowerment",
+        "Youth Representation and Advocacy",
+        "Education and Academic Development",
+        "Communication and Media",
+        "Student Leadership",
+        "Community Engagement",
+        "Inclusive Governance"
+    ],
+
+    slogan: "Leadership, representation and service to the youth.",
+
+    image: "images/bernice-dwamena.jpeg",
+    email: "ber nice",
+    phone: "0546790407",
+    website: "#",
+    facebook: "#",
+    twitter: "#",
+    instagram: "#",
+    linkedin: "https://www.linkedin.com/in/bernice-dwamena-214aa73bb",
+    tiktok: "#"
+},
+{
+    id: "app155",
+    name: "GIFTY DARKO",
+    position: "Municipal Chief Executive",
+    constituency: "Ashaiman",
+    region: "Greater Accra",
+    parliament: "Youth Parliament Ghana",
+    status: "active",
+    ministry: "Ashaiman Municipal Assembly",
+    appointmentDate: "18 November 2026",
+    isMP: false,
+    mpId: null,
+
+    education: "Bachelor of Commerce (BCom) Human Resource Management, University of Cape Coast (UCC) — currently in progress, expected completion in 2028. General Arts, Shama Senior High School — WASSCE. Basic Education, Church of Christ School Complex, Ashaiman — BECE.",
+
+    profession: "Human Resource Management Student",
+
+    experience: "Financial Secretary, CCE UCC Chapter; Finance Committee Member, UCC Association of Business Students (UCCABS); Protocol Prefect, Church of Christ School Complex, Ashaiman; Church Secretary.",
+
+    biography: "Gifty Darko is a young Ghanaian leader with a strong passion for leadership, personal development and making a positive impact in society. Coming from a humble background, she has remained determined to grow beyond limitations and pursue opportunities that enable her to contribute meaningfully to the development of others. She is currently pursuing a Bachelor of Commerce in Human Resource Management at the University of Cape Coast. Her leadership experience includes serving as Financial Secretary of the CCE UCC Chapter, Finance Committee Member of the UCC Association of Business Students, Protocol Prefect at Church of Christ School Complex, Ashaiman, and Church Secretary. She has also participated in community clean-up exercises. Appointed Municipal Chief Executive representing Ashaiman in Youth Parliament Ghana on 18 November 2026, she is committed to leadership, service and community development.",
+
+    vision: "To contribute to youth empowerment, responsible leadership and community development while encouraging young people to participate meaningfully in society.",
+
+    plans: "Encourage youth participation in community development, support educational and personal development opportunities, promote community clean-up exercises and strengthen youth engagement through responsible leadership and service.",
+
+    contribution: "Participated in community clean-up exercises and served in financial, administrative and student leadership roles at the University of Cape Coast and Church of Christ School Complex.",
+
+    currentActivities: "Municipal Chief Executive representing Ashaiman in Youth Parliament Ghana; Bachelor of Commerce Human Resource Management student at the University of Cape Coast.",
+
+    leadershipExperience: "Financial Secretary, CCE UCC Chapter; Finance Committee Member, UCC Association of Business Students (UCCABS); Protocol Prefect, Church of Christ School Complex, Ashaiman; Church Secretary.",
+
+    professionalExperience: "Currently pursuing a Bachelor of Commerce in Human Resource Management at the University of Cape Coast. No separate professional employment experience provided.",
+
+    focusAreas: [
+        "Youth Empowerment",
+        "Leadership and Personal Development",
+        "Human Resource Development",
+        "Education",
+        "Community Development",
+        "Community Clean-up and Sanitation",
+        "Youth Participation"
+    ],
+
+    slogan: "Leadership, personal development and service to society.",
+
+    image: "images/gifty-darko.jpeg",
+    email: "giftydarko98@gmail.com",
+    phone: "0262029702",
+    website: "#",
+    facebook: "GIFTY DARKO",
+    twitter: "@GIFTY DARKO",
+    instagram: "#",
+    linkedin: "GIFTY DARKO",
+    tiktok: "#"
+},
+{
+    id: "app156",
+    name: "COURAGE OCANSEY",
+    position: "District Chief Executive",
+    constituency: "Mporho",
+    region: "Western",
+    parliament: "Youth Parliament Ghana",
+    status: "active",
+    ministry: "Mporho District Assembly",
+    appointmentDate: "13 December 2026",
+    isMP: false,
+    mpId: null,
+
+    education: "Doctor of Medical Laboratory Science, University of Health and Allied Sciences (UHAS) — currently pursuing. Prestea Senior High Technical School — completed; year not provided.",
+
+    profession: "Medical Laboratory Science Student and Aspiring Medical Laboratory Scientist",
+
+    experience: "President, FOAG Hall (Alex Dey), UHAS (current); Deputy Financial Secretary, Class (current).",
+
+    biography: "Courage Ocansey is a young Ghanaian leader, student and aspiring scientist with strong interests in leadership, public service, youth empowerment and community development. He is currently pursuing a Doctor of Medical Laboratory Science degree at the University of Health and Allied Sciences (UHAS), having previously attended Prestea Senior High Technical School. His leadership experience includes serving as President of FOAG Hall (Alex Dey) at UHAS and Deputy Financial Secretary of his class. Appointed District Chief Executive representing Mporho in the Youth Parliament of Ghana on 13 December 2026, he is committed to leadership, service, youth empowerment and community development.",
+
+    vision: "To promote youth empowerment, responsible leadership and community development while encouraging young people to participate meaningfully in decision-making and public service.",
+
+    plans: "Encourage youth participation in community development, promote educational advancement and skills development, support youth leadership initiatives and advocate practical approaches to addressing community concerns.",
+
+    contribution: "Serves as President of FOAG Hall (Alex Dey), UHAS, and Deputy Financial Secretary of his class. His leadership roles reflect his involvement in student representation and organisational service.",
+
+    currentActivities: "District Chief Executive representing Mporho in Youth Parliament Ghana; Doctor of Medical Laboratory Science student at UHAS; President of FOAG Hall (Alex Dey); Deputy Financial Secretary of his class.",
+
+    leadershipExperience: "President, FOAG Hall (Alex Dey), UHAS; Deputy Financial Secretary, Class, UHAS.",
+
+    professionalExperience: "Currently pursuing a Doctor of Medical Laboratory Science degree at UHAS. No separate professional employment experience provided.",
+
+    focusAreas: [
+        "Youth Empowerment",
+        "Public Service and Leadership",
+        "Community Development",
+        "Education and Skills Development",
+        "Student Leadership",
+        "Health and Medical Laboratory Science",
+        "Youth Participation in Governance"
+    ],
+
+    slogan: "Leadership, service and community development.",
+
+    image: "images/courage.jpeg",
+    email: "arshlanblan@gmail.com",
+    phone: "#",
+    website: "#",
+    facebook: "Arshlan Blan",
+    twitter: "#",
+    instagram: "Arshlan Blan",
+    linkedin: "#",
+    tiktok: "Minister Arshlan"
+},
 
 ];
 // Make appointee records accessible to the birthday system
