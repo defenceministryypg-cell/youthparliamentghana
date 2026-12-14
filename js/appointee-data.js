@@ -7717,6 +7717,226 @@ birthday: "10-14",
     linkedin: "https://www.linkedin.com/in/believetevi",
     tiktok: "#"
 },
+    {
+    id: "app149",
+    name: "JENNIFER ANNAN",
+    position: "Municipal Chief Executive",
+    constituency: "Sekondi",
+    region: "Western",
+    parliament: "Youth Parliament Ghana",
+    status: "active",
+    ministry: "Sekondi Municipal Assembly",
+    appointmentDate: "21 November 2026",
+    isMP: false,
+    mpId: null,
+
+    education: "Bachelor of Arts (BA) Media and Communication Studies, Kwame Nkrumah University of Science and Technology (KNUST), 2025–present; expected completion in 2028. Shama Senior High School, 2019–2022.",
+
+    profession: "Media and Communication Studies Student",
+
+    experience: "Peer Mentor, Mastercard Foundation Scholars Program at KNUST; Assistant Girls Prefect, Kow Nketsiah A.M.E. Zion JHS (2018–2019); Freelance Teacher during the COVID-19 period; Radio Production Intern at EIB Network's Abusua FM and Ultimate FM.",
+
+    biography: "Jennifer Annan is a Ghanaian student and Mastercard Foundation Scholar at Kwame Nkrumah University of Science and Technology (KNUST), where she studies Media and Communication Studies. She is passionate about writing, storytelling and using her voice to amplify issues affecting the welfare of young people. Her leadership experience includes serving as Assistant Girls Prefect at Kow Nketsiah A.M.E. Zion JHS and as a Peer Mentor with the Mastercard Foundation Scholars Program at KNUST. She also contributed to community education as a freelance teacher during the COVID-19 period and gained exposure to radio production through an internship at EIB Network's Abusua FM and Ultimate FM. Appointed Municipal Chief Executive representing Sekondi in the Youth Parliament of Ghana on 21 November 2026, she brings an interest in youth representation, communication and community development.",
+
+    vision: "To promote youth participation, amplify the voices of young people and contribute to inclusive community development through effective communication, representation and service.",
+
+    plans: "Use communication and storytelling to highlight youth concerns, encourage meaningful youth participation in local development, support educational opportunities and promote initiatives that advance the welfare and empowerment of young people.",
+
+    contribution: "Served as Assistant Girls Prefect at Kow Nketsiah A.M.E. Zion JHS, Peer Mentor under the Mastercard Foundation Scholars Program at KNUST, and freelance teacher during the COVID-19 period. Her radio production internship at Abusua FM and Ultimate FM provided additional media exposure. She was recognised as Most Disciplined Student at Kow Nketsiah A.M.E. Zion JHS.",
+
+    currentActivities: "Municipal Chief Executive representing Sekondi in the Youth Parliament of Ghana; Media and Communication Studies student at KNUST; Peer Mentor, Mastercard Foundation Scholars Program.",
+
+    leadershipExperience: "Assistant Girls Prefect, Kow Nketsiah A.M.E. Zion JHS (2018–2019); Peer Mentor, Mastercard Foundation Scholars Program at KNUST.",
+
+    professionalExperience: "Radio Production Intern, EIB Network's Abusua FM and Ultimate FM; Freelance Teacher during the COVID-19 period.",
+
+    focusAreas: [
+        "Youth Empowerment",
+        "Youth Representation and Advocacy",
+        "Media and Communication",
+        "Writing and Storytelling",
+        "Education and Learning",
+        "Community Development"
+    ],
+
+    slogan: "Using my voice to amplify the welfare of the youth.",
+
+    image: "images/jennifer-annan.jpeg",
+    email: "Jenniangh20@gmail.com",
+    phone: "0549909631",
+    website: "#",
+    facebook: "#",
+    twitter: "#",
+    instagram: "#The real Jennifer",
+    linkedin: "@ Jennifer Annan",
+    tiktok: "@The real Jennifer"
+},
+{
+    id: "app150",
+    name: "KONADU EVANS",
+    position: "Municipal Chief Executive",
+    constituency: "Tano South",
+    region: "Ahafo",
+    parliament: "Youth Parliament Ghana",
+    status: "active",
+    ministry: "Tano South Municipal Assembly",
+    appointmentDate: "14 November",
+    isMP: false,
+    mpId: null,
+
+    education: "BSc Civil Engineering, University of Mines and Technology (UMaT), Essikado Campus — currently in progress. General Science, Saviour Senior High School, Osiem, Eastern Region — WASSCE completed in 2025. Basic Education, Methodist JHS, Bono Manso, Bono East Region — BECE completion year not provided.",
+
+    profession: "Civil Engineering Student and Youth Leader",
+
+    experience: "Vice President, Saviour Senior High School Science Club (2024/2025 academic year); current EC Board Member, Department of Civil Engineering, UMaT Essikado Campus; SRC and TEIN President Aspirant at UMaT Essikado Campus.",
+
+    biography: "Konadu Evans is a young, passionate and dedicated Ghanaian youth leader from Tano South in the Ahafo Region. He is known for his humility, selfless service and commitment to youth development, education and community service. He is currently pursuing a BSc in Civil Engineering at the University of Mines and Technology (UMaT), Essikado Campus. His leadership journey includes serving as Vice President of the Saviour Senior High School Science Club during the 2024/2025 academic year, where he was recognised for his selfless service. He currently serves as an EC Board Member for his department at UMaT Essikado Campus and has also been an SRC and TEIN President Aspirant. His interests include youth mentorship, student welfare, science activities, community outreach and youth mobilisation.",
+
+    vision: "To contribute to the development of Tano South through youth empowerment, education, community service and responsible leadership.",
+
+    plans: "Support youth mentorship and mobilisation, promote educational and science-related activities, encourage student welfare and community outreach, and strengthen young people's participation in community development.",
+
+    contribution: "Recognised for selfless service as Vice President of the Saviour Senior High School Science Club. Continues to contribute to student representation through his role as an EC Board Member at UMaT Essikado Campus and his involvement in youth leadership activities.",
+
+    currentActivities: "Municipal Chief Executive representing Tano South in Youth Parliament Ghana; Civil Engineering student at UMaT Essikado Campus; EC Board Member for the Department of Civil Engineering.",
+
+    leadershipExperience: "Vice President, Saviour Senior High School Science Club (2024/2025 academic year); EC Board Member, Department of Civil Engineering, UMaT Essikado Campus; SRC and TEIN President Aspirant at UMaT Essikado Campus.",
+
+    professionalExperience: "Currently a Civil Engineering student and youth leader. No separate professional employment experience provided.",
+
+    focusAreas: [
+        "Youth Empowerment",
+        "Education and Science Development",
+        "Youth Mentorship",
+        "Student Welfare",
+        "Community Outreach",
+        "Youth Mobilisation",
+        "Public Service and Leadership"
+    ],
+
+    slogan: "Humility, selfless service and commitment to youth development.",
+
+    image: "images/konadu-evans.jpeg",
+    email: "kwadwokonadu1647@gmail.com",
+    phone: "+233536976609",
+    website: "#",
+    facebook: "Evans Konadu",
+    twitter: "#",
+    instagram: "@j.jkonadu008",
+    linkedin: "Evans Konadu",
+    tiktok: "#"
+},
+{
+    id: "app151",
+    name: "ADOMAKO SAMUEL KWADWO",
+    position: "Municipal Chief Executive",
+    constituency: "New Juaben North",
+    region: "Eastern",
+    parliament: "Youth Parliament Ghana",
+    status: "active",
+    ministry: "New Juaben North Municipal Assembly",
+    appointmentDate: "13 December 2026",
+    isMP: false,
+    mpId: null,
+
+    education: "BSc Geomatic Engineering, University of Mines and Technology (UMaT), Essikado — currently pursuing, expected completion in 2027. General Science, Adisadel College — completed in 2023. Basic Education, CRIG Primary/JHS, Akyem Tafo — completed in 2020. Certificates: Red Cross Society training, Digital Earth Africa training and Microsoft Office Suite training.",
+
+    profession: "Geomatic Engineering Student and Youth Leader",
+
+    experience: "Organizing Secretary, Geomatic Engineering Student Association, UMaT Essikado (former); President, Head of State Awards, UMaT-Essikado Chapter (current); Financial Secretary, SANTAMOGA, UMaT-Essikado (current); Organizing Secretary, LSP Department, PENSA (current); Vice President, AOBA (Adisadel Old Boys Association), UMaT Essikado.",
+
+    biography: "Adomako Samuel Kwadwo, also known as Samuel Kwadwo Adomako, is a young Ghanaian leader born on 14 February 2005 in Koforidua, Eastern Region. He is known for his discipline, humility and commitment to service. He is currently pursuing a BSc in Geomatic Engineering at the University of Mines and Technology (UMaT), Essikado, with an expected graduation year of 2027. His educational journey includes CRIG Primary/JHS, Akyem Tafo, and Adisadel College, where he studied General Science. His leadership experience includes serving as Dispensary Prefect, General Secretary of the Red Cross and Head of the Health Committee at Adisadel College. At UMaT, he has held student leadership positions and continues to serve in various organisational roles. He is also involved in community development through clean-up exercises, youth mentorship programmes and service as an usher at Christ Church-Harris Mission. Appointed Municipal Chief Executive representing New Juaben North in Youth Parliament Ghana on 13 December 2026, he is committed to youth empowerment and community service.",
+
+    vision: "To promote youth empowerment, community development and responsible leadership while encouraging young people to participate actively in building their communities.",
+
+    plans: "Support youth mentorship and empowerment initiatives, encourage community clean-up exercises, promote education and leadership development, and strengthen youth participation in community service and local development.",
+
+    contribution: "Participated in community clean-up exercises and youth mentorship programmes. Served in student leadership roles at Adisadel College and UMaT Essikado, and contributes to his religious community through ushering at Christ Church-Harris Mission.",
+
+    currentActivities: "Municipal Chief Executive representing New Juaben North in Youth Parliament Ghana; BSc Geomatic Engineering student at UMaT Essikado; President of the Head of State Awards, UMaT-Essikado Chapter; Financial Secretary, SANTAMOGA; Organizing Secretary, LSP Department, PENSA; and Vice President, AOBA, UMaT Essikado.",
+
+    leadershipExperience: "Dispensary Prefect, Adisadel College; General Secretary, Red Cross, Adisadel College; Head of the Health Committee, Adisadel College; former Organizing Secretary, Geomatic Engineering Student Association, UMaT; President, Head of State Awards, UMaT-Essikado Chapter; Financial Secretary, SANTAMOGA, UMaT-Essikado; Organizing Secretary, LSP Department, PENSA; Vice President, AOBA, UMaT Essikado.",
+
+    professionalExperience: "Currently pursuing Geomatic Engineering at UMaT. Completed training with the Red Cross Society, Digital Earth Africa and Microsoft Office Suite.",
+
+    focusAreas: [
+        "Youth Empowerment",
+        "Community Development",
+        "Youth Mentorship",
+        "Education and Leadership Development",
+        "Environmental Clean-up and Sanitation",
+        "Community Service",
+        "Youth Participation in Governance"
+    ],
+
+    slogan: "Discipline, humility and commitment to service.",
+
+    image: "images/adomako-samuel-kwadwo.jpeg",
+    email: "adomakosamuel.254@gmail.com",
+    phone: "0204090340",
+    website: "#",
+    facebook: "#",
+    twitter: "#",
+    instagram: "#",
+    linkedin: "Samuel Kwadwo Adomako",
+    tiktok: "#"
+},
+{
+    id: "app152",
+    name: "OHENE INNOCENT",
+    position: "District Chief Executive",
+    constituency: "Akan",
+    region: "Oti",
+    parliament: "Youth Parliament Ghana",
+    status: "active",
+    ministry: "Akan District Assembly",
+    appointmentDate: "14 November 2026",
+    isMP: false,
+    mpId: null,
+
+    education: "BSc Agriculture, Kwame Nkrumah University of Science and Technology (KNUST) — currently in progress. Secondary education at Hohoe Evangelical Presbyterian Senior High School (HEPSS). Basic education at Ho Anglican Junior High School. Earlier primary education at Akum E.P. Primary School.",
+
+    profession: "Agriculture Student and Youth Leader",
+
+    experience: "District Chief Executive, Akan Constituency, Youth Parliament Ghana (2026–present); Assistant School Prefect (ASP), Ho Anglican Junior High School; School Chaplain, Ho Anglican Junior High School; participant in community clean-up and environmental sanitation activities.",
+
+    biography: "Ohene Innocent serves as District Chief Executive under the Youth Parliament of Ghana, representing the Akan Constituency in the Oti Region. Appointed on 14 November 2026, he is currently pursuing a Bachelor of Science in Agriculture at the Kwame Nkrumah University of Science and Technology (KNUST). He began his formal education at Akum E.P. Primary School before proceeding to Ho Anglican Junior High School, where he served as Assistant School Prefect and School Chaplain. He later continued his secondary education at Hohoe Evangelical Presbyterian Senior High School. His early leadership experiences helped shape his values of discipline, responsibility, teamwork and service. He has strong interests in youth empowerment, agriculture, entrepreneurship, leadership and grassroots community development. He believes commercial farming, agricultural mechanisation and climate-smart agribusiness can create employment opportunities, reduce poverty and contribute to Ghana's economic development. As Youth DCE, he is committed to promoting youth participation in local governance, engaging stakeholders and advocating practical solutions to unemployment and community concerns.",
+
+    vision: "To contribute to building a society where young people are empowered with opportunities, agriculture is an attractive and profitable venture, and communities experience sustainable development.",
+
+    plans: "Promote youth participation in local governance, encourage commercial farming and agricultural mechanisation, support climate-smart agribusiness, engage relevant stakeholders and advocate practical solutions to youth unemployment and community development challenges.",
+
+    contribution: "Participates in community clean-up and environmental sanitation activities. His previous school leadership roles as Assistant School Prefect and School Chaplain reflect his commitment to responsibility, teamwork and service.",
+
+    currentActivities: "District Chief Executive representing Akan Constituency in the Youth Parliament of Ghana; pursuing BSc Agriculture at KNUST; participating in community service and environmental sanitation activities.",
+
+    leadershipExperience: "Assistant School Prefect (ASP), Ho Anglican Junior High School; School Chaplain, Ho Anglican Junior High School; District Chief Executive, Akan Constituency, Youth Parliament Ghana.",
+
+    professionalExperience: "Currently pursuing BSc Agriculture at KNUST. No separate professional employment experience provided.",
+
+    focusAreas: [
+        "Youth Empowerment",
+        "Agriculture and Agribusiness",
+        "Agricultural Mechanisation",
+        "Climate-Smart Agriculture",
+        "Youth Participation in Governance",
+        "Entrepreneurship and Employment",
+        "Community Development",
+        "Environmental Sanitation"
+    ],
+
+    slogan: "Leadership, learning and service to humanity.",
+
+    image: "images/ohene-innocent.jpeg",
+    email: "innocentkohene@gmail.com",
+    phone: "+233547156926",
+    website: "#",
+    facebook: "Ohene Innocent",
+    twitter: "Innocent Ohene",
+    instagram: "Innocent Ohene",
+    linkedin: "Innocent Ohene",
+    tiktok: "#"
+},
 
 ];
 // Make appointee records accessible to the birthday system
