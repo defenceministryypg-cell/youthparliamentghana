@@ -8158,6 +8158,172 @@ birthday: "10-14",
     linkedin: "#",
     tiktok: "Minister Arshlan"
 },
+    {
+    id: "app157",
+    name: "OSEI FREDERICK KWASI",
+    position: "District Chief Executive",
+    constituency: "Tain",
+    region: "Bono",
+    parliament: "Youth Parliament Ghana",
+    status: "active",
+    ministry: "Tain District Assembly",
+    appointmentDate: "To be provided",
+    isMP: false,
+    mpId: null,
+
+    education: "Bachelor's degree in Medical Imaging, Kwame Nkrumah University of Science and Technology (KNUST) — currently pursuing, expected completion July 2027. Okomfo Anokye Senior High School, Wiamoase. Basic education at Asikam Presby Primary School and Techiman Adventist Preparatory and JHS.",
+
+    profession: "Medical Imaging Student and Medical Radiographer",
+
+    experience: "President, Catholic and Anglican Students Union, Okomfo Anokye SHS (2018–2019); Acting Head Boy, Okomfo Anokye SHS (June–November 2021); Financial Secretary, Okomfo Anokye SHS SRC (2021–2022); Deputy Head of Sports and Entertainment, Department of Medical Imaging, KNUST (December 2024–August 2025).",
+
+    biography: "Osei Frederick Kwasi is a Ghanaian leader born on 21 March 2001 in Techiman, Bono Region. He has a strong interest in leadership, healthcare, public service and community development. He received his basic education at Asikam Presby Primary School and Techiman Adventist Preparatory and JHS before proceeding to Okomfo Anokye Senior High School in Wiamoase. He is currently pursuing a Bachelor's degree in Medical Imaging at Kwame Nkrumah University of Science and Technology (KNUST), with an expected completion date of July 2027. His leadership journey includes serving as President of the Catholic and Anglican Students Union, Acting Head Boy and Financial Secretary of the SRC at Okomfo Anokye SHS. At KNUST, he served as Deputy Head of Sports and Entertainment for the Department of Medical Imaging. He is also involved in community health education, particularly cancer awareness, and participates in communal labour and sanitation activities. His achievements include being first runner-up in the Radiology Scholar Showdown 2026 and receiving the Best Denominational President recognition in 2022 at Okomfo Anokye SHS.",
+
+    vision: "To contribute to community development through responsible leadership, youth empowerment, healthcare awareness and meaningful public service.",
+
+    plans: "Promote youth participation in local governance, encourage health education and cancer awareness, support community sanitation and communal labour, and advocate opportunities that improve the welfare and development of young people.",
+
+    contribution: "Participates in free health education activities focused on cancer awareness and takes part in communal labour and sanitation exercises. His student leadership roles have also involved representation, administration and sports and entertainment activities.",
+
+    currentActivities: "District Chief Executive representing Tain in Youth Parliament Ghana; pursuing a Bachelor's degree in Medical Imaging at KNUST. The supplied profile also identifies his current professional role as Staff.",
+
+    leadershipExperience: "President, Catholic and Anglican Students Union, Okomfo Anokye SHS (2018–2019); Acting Head Boy, Okomfo Anokye SHS (June–November 2021); Financial Secretary, Okomfo Anokye SHS SRC (2021–2022); Deputy Head of Sports and Entertainment, Department of Medical Imaging, KNUST (December 2024–August 2025).",
+
+    professionalExperience: "Identifies as a Medical Radiographer and Staff. Further details of his current employer and employment period were not provided.",
+
+    focusAreas: [
+        "Youth Empowerment",
+        "Healthcare Awareness",
+        "Cancer Education and Prevention Awareness",
+        "Community Development",
+        "Youth Participation in Governance",
+        "Environmental Sanitation",
+        "Leadership and Public Service"
+    ],
+
+    slogan: "Leadership, healthcare awareness and service to the community.",
+
+    image: "images/osei-frederick-kwasi.jpeg",
+    email: "oseiphredrick9@gmail.com",
+    phone: "0599314550",
+    website: "#",
+    facebook: "The Nafana Boy",
+    twitter: "Rakeem Utd",
+    instagram: "The Nafana Boy",
+    linkedin: "Frederick Kwasi Osei",
+    tiktok: "#"
+},
+{
+    id: "app158",
+    name: "RICHMOND ATTA YEBOAH JUNIOR OWUSU",
+    position: "Municipal Chief Executive",
+    constituency: "Asawase",
+    region: "Ashanti",
+    parliament: "Youth Parliament Ghana",
+    status: "active",
+    ministry: "Asokore Mampong Municipal Assembly",
+    appointmentDate: "17 November 2026",
+    isMP: false,
+    mpId: null,
+
+    education: "Architecture, Kwame Nkrumah University of Science and Technology (KNUST) — degree completed in 2026. MSc Project Management (BT), KNUST — currently in progress.",
+
+    profession: "Architecture Graduate and Project Management Professional",
+
+    experience: "National Service Personnel, Construction Department; Site Clerk, BRRI–GETFund; Committee Member, KNUST Heritage Book and Map Project; Member, KNUST Physical Heritage Map Model Committee.",
+
+    biography: "Richmond Atta Yeboah Junior Owusu is a young Ghanaian leader, Architecture graduate and emerging development professional with strong interests in leadership, youth empowerment, community development and sustainable development. He is an alumnus of the Kwame Nkrumah University of Science and Technology (KNUST), where he studied Architecture and completed his degree in 2026. He is currently pursuing postgraduate studies in MSc Project Management (BT). He has held an appointment within the Department of Architecture at KNUST and served as a member of the KNUST Physical Heritage Map Model Committee. He also contributed to the development of the KNUST Heritage Physical Map Model, the KNUST History Map and a historical book documenting the university's heritage. He currently serves as Municipal Chief Executive for Asawase in the Asokore Mampong Municipality under Youth Parliament Ghana. He is passionate about youth advocacy, inclusive leadership, education and community development, and remains committed to promoting youth participation in decision-making and creating meaningful opportunities for young people.",
+
+    vision: "To promote inclusive leadership, sustainable community development and meaningful youth participation in decision-making, while creating opportunities for young people to contribute to society.",
+
+    plans: "Encourage youth participation in local governance, promote education and leadership development, support sustainable community development initiatives and encourage collaboration between young people and relevant stakeholders to address community needs.",
+
+    contribution: "Contributed to the development of the KNUST Heritage Physical Map Model, KNUST History Map and a historical book documenting the university's heritage. Also served on the KNUST Physical Heritage Map Model Committee.",
+
+    currentActivities: "Municipal Chief Executive representing Asawase in Youth Parliament Ghana; postgraduate student pursuing MSc Project Management (BT) at KNUST.",
+
+    leadershipExperience: "Municipal Chief Executive, Asawase, Youth Parliament Ghana; Member, KNUST Physical Heritage Map Model Committee; Committee Member, KNUST Heritage Book and Map Project.",
+
+    professionalExperience: "National Service Personnel, Construction Department; Site Clerk, BRRI–GETFund; appointment within the Department of Architecture at KNUST.",
+
+    focusAreas: [
+        "Youth Empowerment and Advocacy",
+        "Inclusive Leadership",
+        "Community Development",
+        "Sustainable Development",
+        "Architecture and Urban Development",
+        "Project Management",
+        "Education and Youth Participation in Governance"
+    ],
+
+    slogan: "Inclusive leadership, sustainable development and youth participation.",
+
+    image: "images/richmond-atta.png",
+    email: "owusuyeboahjunior@gmail.com",
+    phone: "0241113906",
+    website: "#",
+    facebook: "#",
+    twitter: "#",
+    instagram: "#",
+    linkedin: "#",
+    tiktok: "#"
+},
+{
+    id: "app159",
+    name: "ENOCK OSARFO",
+    position: "Municipal Chief Executive",
+    constituency: "Asante-Akim North",
+    region: "Ashanti",
+    parliament: "Youth Parliament Ghana",
+    status: "active",
+    ministry: "Asante-Akim North Municipal Assembly",
+    appointmentDate: "To be provided",
+    isMP: false,
+    mpId: null,
+
+    education: "Doctor of Medical Laboratory Science (DMLS), University for Development Studies (UDS) — currently pursuing. Senior High School education at Prempeh College, Kumasi. Basic education at Agogo M/A Saviour Basic School.",
+
+    profession: "Medical Laboratory Science Student, Science Educator and Youth Leader",
+
+    experience: "Science and Mathematics Teacher, El-Elyon Learning Center, Hwidiem; Boys' Prefect, Agogo M/A Saviour Basic School (2018–2019); Deputy Speaker, Young Parliamentarians initiative supported by World Vision Ghana; youth leadership and Scripture teaching within his church.",
+
+    biography: "Enock Osarfo is a young Ghanaian leader, youth advocate and student with strong interests in leadership, education, scientific research and community development. He currently serves as Municipal Chief Executive for the youth of the Asante-Akim North Municipality under the Youth Parliament. His leadership journey began at Agogo M/A Saviour Basic School, where he served as Boys' Prefect from 2018 to 2019. During his Junior High School education, he represented his school as a Young Parliamentarian through a youth parliament initiative supported by World Vision Ghana, serving as Deputy Speaker. Through this initiative, he participated in debates on issues affecting children and received training in leadership, advocacy and civic participation. He has also served in youth leadership within his church, teaching Scripture and guiding young people. Following his Senior High School education at Prempeh College, Kumasi, he worked as a Science and Mathematics Teacher at El-Elyon Learning Center, Hwidiem. He has participated in community clean-up exercises and other community activities. He is a beneficiary of the Ghana Scholarship Secretariat and is currently pursuing a Doctor of Medical Laboratory Science at the University for Development Studies (UDS). He has a strong interest in scientific research, bioinformatics and further academic development to PhD level.",
+
+    vision: "To become a responsible leader who contributes meaningfully to youth development, education, scientific research and community service.",
+
+    plans: "Encourage youth participation in leadership and civic activities, promote educational development and scientific curiosity, support community service initiatives and advocate opportunities that empower young people. He also aims to contribute to the advancement of scientific research, bioinformatics and technology.",
+
+    contribution: "Participated in debates and advocacy activities through a World Vision Ghana-supported young parliamentarians initiative. Contributed to education as a Science and Mathematics Teacher at El-Elyon Learning Center and participates in community clean-up exercises and church-based youth development activities.",
+
+    currentActivities: "Municipal Chief Executive for the youth of Asante-Akim North; Doctor of Medical Laboratory Science student at UDS; involved in church-based youth leadership and Scripture teaching.",
+
+    leadershipExperience: "Boys' Prefect, Agogo M/A Saviour Basic School (2018–2019); Deputy Speaker, Young Parliamentarians initiative supported by World Vision Ghana; youth leadership and Scripture teaching within his church; Municipal Chief Executive, Asante-Akim North.",
+
+    professionalExperience: "Science and Mathematics Teacher, El-Elyon Learning Center, Hwidiem. Academic and research interests include medical laboratory science, bioinformatics and scientific research.",
+
+    focusAreas: [
+        "Youth Empowerment",
+        "Education and Advocacy",
+        "Scientific Research",
+        "Medical Laboratory Science",
+        "Bioinformatics and Technology",
+        "Community Development",
+        "Civic Participation and Leadership",
+        "Church and Youth Development"
+    ],
+
+    slogan: "Leadership, education, research and service to humanity.",
+
+    image: "images/enock-osarfo.jpeg",
+    email: "#",
+    phone: "#",
+    website: "#",
+    facebook: "#",
+    twitter: "#",
+    instagram: "#",
+    linkedin: "#",
+    tiktok: "#"
+},
 
 ];
 // Make appointee records accessible to the birthday system
