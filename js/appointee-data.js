@@ -8093,7 +8093,7 @@ birthday: "10-14",
 
     slogan: "Leadership, personal development and service to society.",
 
-    image: "images/gifty-darko.jpeg",
+    image: "images/giftydarko.jpeg",
     email: "giftydarko98@gmail.com",
     phone: "0262029702",
     website: "#",
