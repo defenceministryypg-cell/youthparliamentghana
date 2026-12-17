@@ -8530,7 +8530,7 @@ birthday: "10-14",
 
     slogan: "Empowering Young People with Knowledge, Skills and Opportunities.",
 
-    image: "images/atia-najaat-mbama.jpeg",
+    image: "images/mbama.jpeg",
     email: "mbamaatianajaat@gmail.com",
     phone: "0556401212",
     website: "#",
