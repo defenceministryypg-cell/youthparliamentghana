@@ -8111,7 +8111,7 @@ birthday: "10-14",
     region: "Western",
     parliament: "Youth Parliament Ghana",
     status: "active",
-    ministry: "Mpohor District Assembly",
+    ministry: "Mporho District Assembly",
     appointmentDate: "13 December 2026",
     isMP: false,
     mpId: null,
@@ -8158,7 +8158,7 @@ birthday: "10-14",
     linkedin: "#",
     tiktok: "Minister Arshlan"
 },
-    {
+{
     id: "app157",
     name: "OSEI FREDERICK KWASI",
     position: "District Chief Executive",
@@ -8324,7 +8324,7 @@ birthday: "10-14",
     linkedin: "#",
     tiktok: "#"
 },
-    {
+{
     id: "app160",
     name: "WAJA OSCAR BACHUNLA",
     position: "District Chief Executive",
