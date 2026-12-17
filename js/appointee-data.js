@@ -8324,6 +8324,442 @@ birthday: "10-14",
     linkedin: "#",
     tiktok: "#"
 },
+    {
+    id: "app160",
+    name: "WAJA OSCAR BACHUNLA",
+    position: "District Chief Executive",
+    constituency: "Zabzugu",
+    region: "Northern",
+    parliament: "Youth Parliament Ghana",
+    status: "active",
+    ministry: "Zabzugu District Assembly",
+    appointmentDate: "2 December 2026",
+    isMP: false,
+    mpId: null,
+
+    education: "Bachelor of Science in Diagnostic Imaging (Radiography), University of Health and Allied Sciences (UHAS) — currently in progress, expected completion in 2028. General Science, St. Mary's Seminary Senior High School, Lolobi — WASSCE completed in 2023. Kpassa D/A Junior High School — BECE completed in 2020. Kuntumbiyili R/C Primary School — attended from 2011 to 2016.",
+
+    profession: "Student Radiographer",
+
+    experience: "Youth Leader, Good News Apostolic Ministry, Sibi; Public Relations Officer, NK Students' Union, St. Mary's Seminary Senior High School; Sports Prefect, Kuntumbiyili R/C Primary School.",
+
+    biography: "Waja Oscar Bachunla is a young Ghanaian leader, student radiographer and youth advocate with a passion for leadership, youth empowerment, education, healthcare advocacy and community development. He began his basic education at Kuntumbiyili R/C Primary School, where he studied from 2011 to 2016 and served as Sports Prefect. He proceeded to Kpassa D/A Junior High School, completing his basic education and sitting for the BECE in 2020. He subsequently attended St. Mary's Seminary Senior High School, Lolobi, where he studied General Science and completed the WASSCE in 2023. During his time there, he served as Public Relations Officer of the NK Students' Union. He later gained admission to the University of Health and Allied Sciences (UHAS), where he is currently pursuing a Bachelor of Science in Diagnostic Imaging (Radiography), with an expected graduation year of 2028. Beyond his academic pursuits, he serves as Youth Leader of Good News Apostolic Ministry, Sibi, contributing to youth leadership, development and spiritual growth. As District Chief Executive for Zabzugu under Youth Parliament Ghana, he is committed to promoting youth participation, educational development, responsible leadership and community engagement.",
+
+    vision: "To contribute to a society where young people are empowered through education, responsible leadership, healthcare awareness and active participation in community development.",
+
+    plans: "Promote youth participation in local governance, encourage educational advancement, support healthcare advocacy and awareness, strengthen youth leadership and encourage community engagement and development initiatives.",
+
+    contribution: "Serves as Youth Leader of Good News Apostolic Ministry, Sibi, and has contributed to student representation as Public Relations Officer of the NK Students' Union. His earlier leadership experience includes serving as Sports Prefect at Kuntumbiyili R/C Primary School.",
+
+    currentActivities: "District Chief Executive representing Zabzugu in Youth Parliament Ghana; Diagnostic Imaging (Radiography) student at UHAS; Youth Leader of Good News Apostolic Ministry, Sibi.",
+
+    leadershipExperience: "Youth Leader, Good News Apostolic Ministry, Sibi; Public Relations Officer, NK Students' Union, St. Mary's Seminary Senior High School; Sports Prefect, Kuntumbiyili R/C Primary School.",
+
+    professionalExperience: "Currently pursuing a Bachelor of Science in Diagnostic Imaging (Radiography) at UHAS. No separate professional employment experience provided.",
+
+    focusAreas: [
+        "Youth Empowerment",
+        "Education and Development",
+        "Healthcare Advocacy",
+        "Diagnostic Imaging and Radiography",
+        "Youth Leadership",
+        "Community Engagement",
+        "Responsible Governance"
+    ],
+
+    slogan: "Leadership, education, healthcare advocacy and community development.",
+
+    image: "images/waja-oscar-bachunla.jpeg",
+    email: "wajaosca@gmail.com",
+    phone: "0595407024",
+    website: "#",
+    facebook: "#",
+    twitter: "#",
+    instagram: "#",
+    linkedin: "#",
+    tiktok: "#"
+},
+{
+    id: "app161",
+    name: "EMMANUEL KOBBY DADSON",
+    position: "Municipal Chief Executive (MCE)",
+    constituency: "Prestea-Huni Valley",
+    region: "Western",
+    parliament: "Youth Parliament Ghana",
+    status: "active",
+    ministry: "Prestea-Huni Valley Municipal Assembly",
+    appointmentDate: "11 October 2026",
+    isMP: false,
+    mpId: null,
+
+    education: "BSc Logistics and Transport Management, University of Mines and Technology (UMaT) — In Progress; St. John's School — General Arts, WASSCE (2022).",
+
+    profession: "Logistics and Transport Management.",
+    experience: "DC Miller Shipping LLC, Dubai; Nezo Oilfield Supplies Ltd.; Chisco Transport Ltd., Nigeria; Ghana Navy, Western Naval Command; Prestea Sankofa Gold Ltd.",
+
+    biography: "Hon. Emmanuel Kobby Dadson is a Ghanaian youth leader passionate about leadership and youth empowerment. He serves as the Municipal Chief Executive for Prestea-Huni Valley under the Youth Parliament of Ghana. He is pursuing a BSc in Logistics and Transport Management at the University of Mines and Technology (UMaT), with professional interests in logistics, shipping, transport and procurement. His community work focuses on improving young people's access to internships, scholarships and National Service opportunities.",
+
+    vision: "To promote inclusive youth development and create opportunities that enable young people to participate meaningfully in community development.",
+
+    plans: "To support initiatives that improve youth access to internships, scholarships and National Service opportunities, while encouraging leadership development and community participation.",
+
+    contribution: "Contributes to youth empowerment through initiatives aimed at improving access to career and educational opportunities.",
+
+    currentActivities: "Serving as Municipal Chief Executive for Prestea-Huni Valley and pursuing a BSc in Logistics and Transport Management at UMaT.",
+
+    leadershipExperience: "Municipal Chief Executive, Prestea-Huni Valley — Youth Parliament of Ghana.",
+
+    professionalExperience: "DC Miller Shipping LLC, Dubai; Nezo Oilfield Supplies Ltd.; Chisco Transport Ltd., Nigeria; Ghana Navy, Western Naval Command; Prestea Sankofa Gold Ltd.",
+
+    focusAreas: [
+        "Youth Empowerment",
+        "Internship Opportunities",
+        "Scholarships",
+        "National Service Access",
+        "Logistics and Transport",
+        "Community Development"
+    ],
+
+    slogan: "Empowering Youth, Creating Opportunities.",
+
+    image: "images/emmanuel-kobby.jpeg",
+    email: "dadsonkobby12@gmail.com",
+    phone: "+233597959423",
+    website: "#",
+    facebook: "#",
+    twitter: "#",
+    instagram: "#",
+    linkedin: "#",
+    tiktok: "#"
+},
+{
+    id: "app162",
+    name: "YOMAA GODFRED",
+    position: "Municipal Chief Executive (MCE)",
+    constituency: "Jaman South",
+    region: "Bono",
+    parliament: "Youth Parliament Ghana",
+    status: "active",
+    ministry: "Jaman South Municipal Assembly",
+    appointmentDate: "11 December 2026",
+    isMP: false,
+    mpId: null,
+
+    education: "St. John of God College of Health — Diploma in Orthopaedics, expected 2028. Currently Level 200, Trauma and Orthopaedics.",
+
+    profession: "Student — Trauma and Orthopaedics.",
+    experience: "To be provided.",
+
+    biography: "Yomaa Godfred is a youth leader serving as Municipal Chief Executive for Jaman South under the Youth Parliament Ghana. He is currently a Level 200 student in Trauma and Orthopaedics at St. John of God College of Health, where he is pursuing a Diploma in Orthopaedics expected to be completed in 2028.",
+
+    vision: "To promote youth participation, leadership development and inclusive community development in Jaman South.",
+
+    plans: "To encourage youth involvement in community initiatives and support opportunities that promote education, health awareness and youth empowerment.",
+
+    contribution: "To be provided.",
+
+    currentActivities: "Serving as Municipal Chief Executive for Jaman South and pursuing studies in Trauma and Orthopaedics.",
+
+    leadershipExperience: "Municipal Chief Executive (MCE), Jaman South — Youth Parliament Ghana.",
+
+    professionalExperience: "Student in Trauma and Orthopaedics.",
+
+    focusAreas: [
+        "Youth Empowerment",
+        "Education",
+        "Health Awareness",
+        "Community Development",
+        "Youth Leadership"
+    ],
+
+    slogan: "To be provided.",
+
+    image: "images/yomaa-godfred.jpeg",
+    email: "yomaagodfred8@gmail.com",
+    phone: "0596618086",
+    website: "#",
+    facebook: "#",
+    twitter: "#",
+    instagram: "Godfredmills",
+    linkedin: "#",
+    tiktok: "#"
+},
+{
+    id: "app163",
+    name: "ATIA NAJAAT MBAMA",
+    position: "Municipal Chief Executive (MCE)",
+    constituency: "Bawku Central",
+    region: "Upper East",
+    parliament: "Youth Parliament Ghana",
+    status: "active",
+    ministry: "Bawku Municipal Assembly",
+    appointmentDate: "13 December 2026",
+    isMP: false,
+    mpId: null,
+
+    education: "University for Development Studies (UDS) — BSc Financial Accounting, Final Year; Year of Completion: To be provided. Abe Halperin School — BECE; St. Monica's Senior High School.",
+
+    profession: "Youth Advocate; Financial Accounting Student.",
+    experience: "Intern, Gaida Com; Debate President; Amnesty International Secretary, UDS City Campus Chapter; Trainer and Playmaker, Yefl Ghana in collaboration with Dunk Ghana; Deputy Public Relations and Community Mobilisation Officer, DTI.",
+
+    biography: "Atia Najaat Mbama was born in Tamale, Ghana. She began her basic education at Abe Halperin School, where she completed her BECE, before proceeding to St. Monica's Senior High School. She is currently a final-year Financial Accounting student at the University for Development Studies. She serves as Debate President and Amnesty International Secretary for the UDS City Campus Chapter, where she trains individuals in public speaking, confidence building and effective communication. She is also an intern at Gaida Com, where she hosts discussions that provide platforms for sharing ideas on important issues. Her advocacy work focuses on youth development, women and children's empowerment, inclusive governance, counselling, mental health, and human and drug abuse prevention.",
+
+    vision: "To build a more informed, skilled, responsible and empowered generation of young people in Bawku Central by creating platforms for youth to share ideas, participate in decision-making and connect with educational, skills-development and entrepreneurship opportunities.",
+
+    plans: "To promote youth development, community engagement, drug-abuse prevention and awareness, education, women's empowerment, entrepreneurship and youth skills development. To create opportunities for young people to contribute ideas and participate in decisions that improve society and support economic productivity.",
+
+    contribution: "Supports children's education through sports-based learning and uses drama and community mobilisation to create awareness and advocate on current social issues. Also promotes public speaking, confidence building and youth participation.",
+
+    currentActivities: "Final-year Financial Accounting student at UDS; Debate President; Amnesty International Secretary, UDS City Campus Chapter; Intern at Gaida Com; youth advocate and community trainer.",
+
+    leadershipExperience: "Debate President; Amnesty International Secretary, UDS City Campus Chapter; Deputy Public Relations and Community Mobilisation Officer, DTI.",
+
+    professionalExperience: "Intern, Gaida Com — hosting discussions and facilitating the exchange of ideas. Trainer and Playmaker, Yefl Ghana in collaboration with Dunk Ghana — educating children through sports. Deputy Public Relations and Community Mobilisation Officer, DTI — using drama for awareness and advocacy.",
+
+    focusAreas: [
+        "Youth Development",
+        "Women and Children's Empowerment",
+        "Inclusive Governance",
+        "Drug Abuse Prevention",
+        "Mental Health Awareness",
+        "Education and Skills Development",
+        "Entrepreneurship",
+        "Public Speaking and Leadership",
+        "Community Engagement"
+    ],
+
+    slogan: "Empowering Young People with Knowledge, Skills and Opportunities.",
+
+    image: "images/atia-najaat-mbama.jpeg",
+    email: "mbamaatianajaat@gmail.com",
+    phone: "0556401212",
+    website: "#",
+    facebook: "#",
+    twitter: "#",
+    instagram: "#",
+    linkedin: "Atia Najaat Mbama",
+    tiktok: "#"
+},
+{
+    id: "app164",
+    name: "PRINCE OKUMAH",
+    position: "Municipal Chief Executive (MCE)",
+    constituency: "Salaga South",
+    region: "Savannah",
+    parliament: "Youth Parliament Ghana",
+    status: "active",
+    ministry: "East Gonja Municipal Assembly",
+    appointmentDate: "2 October 2026",
+    isMP: false,
+    mpId: null,
+
+    education: "Master's Degree in Communication Studies, University of Ghana, Legon (2024/25; completed 2026); Advanced Certificate in Fish Production and Aquaculture, National Fisheries and Aquaculture Training Institute (2023/24); BSc Agriculture, University of Ghana, Legon (2017–2021); WASSCE General Science, Yeji Senior High Technical School (2016); St. Bernard R/C Junior High School (2010).",
+
+    profession: "Agriculture and Aquaculture Professional; Communication Studies Graduate; Youth Advocate; Development Practitioner.",
+
+    experience: "District Coordinator, Feed Ghana Programme, Ministry of Food and Agriculture, Department of Agriculture, Ayawaso West Wuogon Municipal Assembly; Managing Director and Projects Manager, Generational Care Mindset Africa (GCM Africa); Professional Fish Production and Aquaculture Consultant; Clientele Based and Development Officer, Agrisolve Company Limited (2023); English Master, Ideal College International Senior High School (2022); Financial Consultant, Prudential Life Insurance Company, Spintex Branch (2022); Trainer and Consultant, Aquaculture for Food and Jobs National Training Programme (2024); Teacher, Perez Academy and Royal Educational Complex, Yeji (2015); Teaching Assistant, University of Ghana (2021/22).",
+
+    biography: "Prince Okumah hails from Abrumase in the Salaga South Constituency, East Gonja Municipality, Savannah Region. He is a vibrant and results-oriented young leader passionate about empowering young people to become agents of change across different sectors of society. He holds a Master's Degree in Communication Studies from the University of Ghana and a Bachelor of Science Degree in Agriculture. He also holds an Advanced Certificate in Fish Production and Aquaculture. His professional interests span agriculture, aquaculture, communication, development and youth empowerment. He currently serves as District Coordinator of the Feed Ghana Programme and Managing Director and Projects Manager of Generational Care Mindset Africa (GCM Africa).",
+
+    vision: "To empower young people in Salaga South and across Ghana to become informed, skilled, responsible and active agents of change. He envisions a society where young people have platforms to share ideas, participate in decision-making and access opportunities that improve their lives and communities.",
+
+    plans: "To promote youth empowerment, education, entrepreneurship, skills development and community engagement. To support young people in accessing internships, National Service opportunities, scholarships, leadership development and mentorship. To encourage agriculture and aquaculture development, strengthen community participation and create opportunities for young people to contribute to local development.",
+
+    contribution: "Has helped secure National Service special postings and repostings for over 30 personnel; mentored more than 50 young people; supported tertiary students in pursuing leadership positions; trained over 1,000 beneficiaries in fish farming and aquaculture across Ghana; helped students access campus accommodation and internship opportunities; organized over 500 National Service Personnel for a national clean-up exercise in 2022; and contributed to youth leadership, constitutional review, community sports and development initiatives.",
+
+    currentActivities: "Serving as District Coordinator of the Feed Ghana Programme under the Ministry of Food and Agriculture and Managing Director and Projects Manager of Generational Care Mindset Africa. Also serves as 1st Deputy Acting Speaker of the Kulaw Youth Parliament in Salaga South Constituency and participates in youth advocacy and community development activities.",
+
+    leadershipExperience: "1st Deputy Acting Speaker, Kulaw Youth Parliament, Salaga South Constituency; President/Leader, University of Ghana Department of Communication Studies Master's Students (2024/25); GRASAG-UG Representative on the University of Ghana School of Graduate Studies Management, Admissions and Academics Board (2025); Research and Academics Committee Chairman, GRASAG-UG (2025); UGSRC General Assembly Member representing graduate students (2025); International Relations and Diplomacy Committee Member, GRASAG-National (2025); Vetting Committee Chairman, National Association of Gonjaland Students of Ghana (2022 and 2025); Communications Officer, Agritop Cohort 2 (2023); President, Ghana National Service Personnel Association, LaNMMA (2021/22); President, IAAS-UG (2020/21); Sponsorship Committee Chairman, University of Ghana Parliament House (2019–2021); Speaker of Congress, IAAS-Ghana (2021/22); Chief Justice, NAGS-Ghana (2021/22); Editor-in-Chief, IAAS-UG (2019/20); Member, University of Ghana Debating Society (2017–2021); Member, Sarbah Hall Siren Board/Editors Board (2020/21); Block President, Sarbah Main Hall (2019/20); Member, Sarbah Hall General Assembly (2018–2021); General Secretary and Public Relations Officer, NAGS-UG; Member, National Communications, Information and Publicity Committee, Gonjaland Youth Association; PRO, Greater Accra Gonjaland Youth Association of East Gonja Municipality (2026); Constitutional Review Committee Chairman, NAGS-Ghana (2021/22); Deputy Editor-in-Chief, IAAS-UG (2018/19); Class Representative, University of Ghana School of Agriculture 2021 Graduation Class; President, Yeji Senior High Technical School Debating Club (2015/16); President, National Association of Gonjaland Students of Yeji Senior High Technical School (2015/16); Member, National Maths and Science Quiz Team (2015/16); School Prefect, St. Bernard R/C Junior High School (2009/10).",
+
+    professionalExperience: "District Coordinator, Feed Ghana Programme, Ministry of Food and Agriculture; Managing Director and Projects Manager, Generational Care Mindset Africa; Professional Fish Production and Aquaculture Consultant; Clientele Based and Development Officer, Agrisolve Company Limited; English Master, Ideal College International Senior High School; Financial Consultant, Prudential Life Insurance Company; Trainer and Consultant, Aquaculture for Food and Jobs National Training Programme; Teacher, Perez Academy and Royal Educational Complex; Teaching Assistant, University of Ghana.",
+
+    focusAreas: [
+        "Youth Empowerment",
+        "Leadership Development",
+        "Education and Mentorship",
+        "Agriculture and Aquaculture",
+        "Entrepreneurship",
+        "National Service Opportunities",
+        "Community Development",
+        "Skills Development",
+        "Public Speaking and Communication",
+        "Youth Employment"
+    ],
+
+    slogan: "Empowering Young People to Become Agents of Change.",
+
+    image: "images/prince-okumah.jpeg",
+    email: "okumahramseyprince@gmail.com",
+    phone: "+233248803998",
+    website: "#",
+    facebook: "Prince Okumah",
+    twitter: "Prince Okumah",
+    instagram: "okumahprinceramsey",
+    linkedin: "Prince Okumah",
+    tiktok: "#"
+},
+{
+    id: "app165",
+    name: "DIANA BINTAIN",
+    position: "District Chief Executive (DCE)",
+    constituency: "Wulensi",
+    region: "Northern",
+    parliament: "Youth Parliament Ghana",
+    status: "active",
+    ministry: "Nanumba South District Assembly",
+    appointmentDate: "13 December 2026",
+    isMP: false,
+    mpId: null,
+
+    education: "University of Cape Coast — BA Linguistics (Level 300, In Progress; Expected Completion: 2028); Mangoase Senior High School — Completed 2024; Morning Star School, Lungni — Junior High School; Immaculate Heart of Mary Basic School, Lungni — Basic Education.",
+
+    profession: "Student and Aspiring Education Professional.",
+    experience: "Senior Girls' Prefect, Morning Star School, Lungni; Students' Representative Council (SRC) Coordinator, Mangoase Senior High School, Akuapem North; Sabbath School Teacher, Church.",
+
+    biography: "Diana Bintain hails from Lungni in the Nanumba South District of the Northern Region of Ghana. She is currently a Level 300 student at the University of Cape Coast, pursuing a Bachelor of Arts degree in Linguistics, with an expected completion year of 2028. She has demonstrated leadership from her early educational years, serving as Senior Girls' Prefect at Morning Star School, Lungni, and SRC Coordinator at Mangoase Senior High School in the Akuapem North District. She has also served as a Sabbath School Teacher, contributing to religious education and community engagement. She is passionate about education, leadership, effective communication and youth development, and aspires to become an English Language teacher at the senior high school level or a university lecturer.",
+
+    vision: "To promote education, effective communication, youth leadership and community development, while creating opportunities for young people to grow and contribute meaningfully to society.",
+
+    plans: "To encourage educational development, youth participation, leadership training and effective communication among young people in the Nanumba South District. To support initiatives that promote learning, personal development and community engagement.",
+
+    contribution: "Contributed to student leadership and development as Senior Girls' Prefect and SRC Coordinator, and supported religious education and community engagement through service as a Sabbath School Teacher.",
+
+    currentActivities: "Serving as District Chief Executive for Nanumba South under the Youth Parliament Ghana while pursuing a BA in Linguistics at the University of Cape Coast.",
+
+    leadershipExperience: "Senior Girls' Prefect, Morning Star School, Lungni; SRC Coordinator, Mangoase Senior High School; Sabbath School Teacher, Church.",
+
+    professionalExperience: "Student at the University of Cape Coast; aspiring English Language teacher at the senior high school level or university lecturer.",
+
+    focusAreas: [
+        "Education",
+        "Youth Development",
+        "Leadership Development",
+        "Effective Communication",
+        "Student Empowerment",
+        "Community Engagement"
+    ],
+
+    slogan: "Empowering Youth Through Education and Leadership.",
+
+    image: "images/diana-bintain.jpeg",
+    email: "bintaindiana@gmail.com",
+    phone: "0532518348",
+    website: "#",
+    facebook: "#",
+    twitter: "#",
+    instagram: "#",
+    linkedin: "#",
+    tiktok: "#"
+},
+{
+    id: "app166",
+    name: "ADZAKORSI GILBERT DESTINY",
+    position: "Municipal Chief Executive (MCE)",
+    constituency: "Kpando",
+    region: "Volta",
+    parliament: "Youth Parliament Ghana",
+    status: "active",
+    ministry: "Kpando Municipal Assembly",
+    appointmentDate: "4 November 2026",
+    isMP: false,
+    mpId: null,
+
+    education: "University of Ghana, Legon — Bachelor of Arts in Geography and History (Level 200, In Progress).",
+
+    profession: "Geography and History Student.",
+    experience: "Compound Overseer, Kpando Bame M/A Basic School; Dining Hall Overseer, Kpando Senior High School.",
+
+    biography: "Adzakorsi Gilbert Destiny is a confident, articulate and visionary young leader from Kpando in the Volta Region of Ghana. He is known for his public speaking skills, ability to mobilise people and passion for youth development and good governance. He believes leadership is about service, accountability and creating opportunities for others. He is currently pursuing a Bachelor of Arts degree in Geography and History at the University of Ghana, Legon. His academic journey has strengthened his understanding of society, development and leadership, and deepened his commitment to national development. He serves as the Municipal Chief Executive for Kpando Municipal Assembly under the Youth Parliament Ghana. He is also an active member of the Geography and Resource Development Students Association (GREDSA-UG), where he serves on the Educational Committee, and the History Students Association, Legon (HISTAL), where he serves on the Welfare and Planning Committee. He is involved in grassroots mobilisation, political education and student leadership. Through the Youth Parliament Ghana and other platforms, he participates in initiatives focused on youth development, civic education and community mobilisation.",
+
+    vision: "Empowering Change, Inspiring Excellence. To promote leadership that serves, inspires and transforms the younger generation through accountability, good governance and meaningful opportunities for young people.",
+
+    plans: "To promote youth development, civic education, grassroots mobilisation and good governance in Kpando. To encourage young people to participate in decision-making, student leadership and community development initiatives.",
+
+    contribution: "Contributes to student leadership and youth development through his involvement in GREDSA-UG, HISTAL and the Youth Parliament Ghana. His previous school leadership roles also reflect his commitment to responsibility and service.",
+
+    currentActivities: "Serving as Municipal Chief Executive for Kpando Municipal Assembly under the Youth Parliament Ghana; pursuing a BA in Geography and History at the University of Ghana; serving on the Educational Committee of GREDSA-UG and the Welfare and Planning Committee of HISTAL.",
+
+    leadershipExperience: "Municipal Chief Executive, Kpando Municipal Assembly — Youth Parliament Ghana; Member, Educational Committee, Geography and Resource Development Students Association, University of Ghana (GREDSA-UG); Member, Welfare and Planning Committee, History Students Association, Legon (HISTAL); Compound Overseer, Kpando Bame M/A Basic School; Dining Hall Overseer, Kpando Senior High School.",
+
+    professionalExperience: "Student of Geography and History, University of Ghana, Legon; Compound Overseer, Kpando Bame M/A Basic School; Dining Hall Overseer, Kpando Senior High School.",
+
+    focusAreas: [
+        "Youth Development",
+        "Good Governance",
+        "Public Speaking",
+        "Grassroots Mobilisation",
+        "Civic Education",
+        "Student Leadership",
+        "Community Development",
+        "Accountability"
+    ],
+
+    slogan: "Empowering Change, Inspiring Excellence.",
+
+    image: "images/akorsi-gilbert-destiny.jpeg",
+    email: "mr.gda.adzakorsi@gmail.com",
+    phone: "0539430420",
+    website: "#",
+    facebook: "#",
+    twitter: "#",
+    instagram: "#",
+    linkedin: "#",
+    tiktok: "#"
+},
+{
+    id: "app167",
+    name: "GAMEL BAIDOO",
+    position: "Municipal Chief Executive (MCE)",
+    constituency: "Bibiani-Anhwiaso-Bekwai",
+    region: "Western North",
+    parliament: "Youth Parliament Ghana",
+    status: "active",
+    ministry: "Bibiani-Anhwiaso-Bekwai Municipal Assembly",
+    appointmentDate: "2 October 2026",
+    isMP: false,
+    mpId: null,
+
+    education: "University of Mines and Technology (UMaT), Tarkwa — Bachelor of Science in Petrochemical Engineering (Level 300, In Progress; Expected Completion: 2027).",
+
+    profession: "Petrochemical Engineering Student.",
+    experience: "Judicial Chairman/Chairperson, School of Petroleum Studies Students' Association (SPetSSA), UMaT; Electoral Commissioner, TARPSA UMaT; Organizer, Tarkwa Senior High School Old Students Association (TARPSA UMaT); General Secretary, Boys in Science and Technology (BIST); Member, Judiciary Committee, Students' Representative Council (SRC-UMaT).",
+
+    biography: "Gamel Baidoo is a young Ghanaian student leader and aspiring professional engineer with a keen interest in leadership, governance and youth development. He is a Level 300 student pursuing a Bachelor of Science degree in Petrochemical Engineering at the University of Mines and Technology (UMaT), Tarkwa. His academic interests include process engineering, energy systems and sustainable industrial development. He serves as Judicial Chairman/Chairperson of the School of Petroleum Studies Students' Association (SPetSSA), where he has contributed to the revision of the faculty constitution and resolved five cases brought before his office, promoting accountability, fairness and discipline. He is also a member of Youth Parliament Ghana, representing the Bibiani-Anhwiaso-Bekwai Municipality, where he champions youth participation in governance and inclusive development.",
+
+    vision: "To promote accountable leadership, inclusive governance and meaningful youth participation in decision-making, while encouraging sustainable development and opportunities for young people.",
+
+    plans: "To encourage youth participation in local governance, promote fairness and accountability, support leadership development and advocate for inclusive community development in Bibiani-Anhwiaso-Bekwai.",
+
+    contribution: "Contributed to the revision of the SPetSSA faculty constitution and resolved five cases brought before his office, promoting accountability, fairness and discipline. Also contributes to student leadership through his involvement in TARPSA UMaT, BIST and SRC-UMaT.",
+
+    currentActivities: "Serving as Judicial Chairman/Chairperson of SPetSSA, UMaT; Municipal Chief Executive for Bibiani-Anhwiaso-Bekwai under Youth Parliament Ghana; and pursuing a BSc in Petrochemical Engineering at UMaT.",
+
+    leadershipExperience: "Judicial Chairman/Chairperson, School of Petroleum Studies Students' Association (SPetSSA), UMaT; Electoral Commissioner, TARPSA UMaT; Organizer, Tarkwa Senior High School Old Students Association (TARPSA UMaT); General Secretary, Boys in Science and Technology (BIST); Member, Judiciary Committee, Students' Representative Council (SRC-UMaT).",
+
+    professionalExperience: "Student of Petrochemical Engineering, University of Mines and Technology, Tarkwa.",
+
+    focusAreas: [
+        "Youth Participation in Governance",
+        "Accountability and Fairness",
+        "Leadership Development",
+        "Inclusive Community Development",
+        "Petrochemical Engineering",
+        "Energy Systems",
+        "Sustainable Industrial Development"
+    ],
+
+    slogan: "To be provided.",
+
+    image: "images/gamel-baidoo.jpeg",
+    email: "gamelbaidoo@gmail.com",
+    phone: "0257359894",
+    website: "#",
+    facebook: "https://www.facebook.com/share/1G9q4ahk8s/?mibextid=wwXlfr",
+    twitter: "#",
+    instagram: "#",
+    linkedin: "https://www.linkedin.com/in/gamel-baidoo-25188a2a9",
+    tiktok: "#"
+},
 
 ];
 // Make appointee records accessible to the birthday system
