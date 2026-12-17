@@ -8588,7 +8588,7 @@ birthday: "10-14",
 
     slogan: "Empowering Young People to Become Agents of Change.",
 
-    image: "images/prince-okumah.jpeg",
+    image: "images/okumah.jpeg",
     email: "okumahramseyprince@gmail.com",
     phone: "+233248803998",
     website: "#",
@@ -8696,7 +8696,7 @@ birthday: "10-14",
 
     slogan: "Empowering Change, Inspiring Excellence.",
 
-    image: "images/akorsi-gilbert-destiny.jpeg",
+    image: "images/destiny.jpeg",
     email: "mr.gda.adzakorsi@gmail.com",
     phone: "0539430420",
     website: "#",
