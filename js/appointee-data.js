@@ -8474,7 +8474,7 @@ birthday: "10-14",
 
     slogan: "To be provided.",
 
-    image: "images/yomaa-godfred.jpeg",
+    image: "images/yomaa.jpeg",
     email: "yomaagodfred8@gmail.com",
     phone: "0596618086",
     website: "#",
