@@ -1200,6 +1200,253 @@
 
 
 
+
+        /* ==========================================
+           YPG COMPACT APPOINTEE DIRECTORY CARDS
+           Final overrides for a shorter card layout
+        ========================================== */
+
+        #appointeeGrid {
+            align-items: start !important;
+            gap: 18px 14px !important;
+        }
+
+        #appointeeGrid > .appointee-item {
+            align-self: start !important;
+            height: auto !important;
+        }
+
+        #appointeeGrid .appointee-card {
+            height: auto !important;
+            min-height: 0 !important;
+            border-radius: 11px;
+        }
+
+        #appointeeGrid .appointee-photo {
+            height: 165px !important;
+            padding: 7px 7px 0 !important;
+        }
+
+        #appointeeGrid .appointee-photo img {
+            object-position: center 15%;
+        }
+
+        #appointeeGrid .appointee-content {
+            flex: 0 1 auto !important;
+            padding: 12px 12px 13px !important;
+        }
+
+        #appointeeGrid .appointee-content h3 {
+            font-size: 14px !important;
+            line-height: 1.32 !important;
+            margin-bottom: 6px !important;
+        }
+
+        #appointeeGrid .appointee-position {
+            font-size: 11px !important;
+            line-height: 1.4 !important;
+            margin-bottom: 10px !important;
+        }
+
+        #appointeeGrid .appointee-meta {
+            gap: 7px !important;
+            padding-top: 9px !important;
+        }
+
+        #appointeeGrid .appointee-meta > span,
+        #appointeeGrid .appointee-constituency {
+            font-size: 10px !important;
+            line-height: 1.45 !important;
+        }
+
+        #appointeeGrid .constituency-verified-badge,
+        #appointeeGrid .unverified-badge {
+            font-size: 8px !important;
+            padding: 3px 7px !important;
+        }
+
+        #appointeeGrid .constituency-verification-warning {
+            margin-top: 7px !important;
+            padding: 6px 7px !important;
+            font-size: 9px !important;
+        }
+
+        #appointeeGrid .view-profile {
+            margin-top: 12px !important;
+            padding-top: 9px !important;
+            font-size: 11px !important;
+        }
+
+        @media (min-width: 1200px) {
+            #appointeeGrid {
+                grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
+            }
+        }
+
+        @media (min-width: 768px) and (max-width: 1199.98px) {
+            #appointeeGrid {
+                grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+            }
+        }
+
+        @media (max-width: 767.98px) {
+            #appointeeGrid {
+                grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+                gap: 12px 9px !important;
+            }
+
+            #appointeeGrid .appointee-photo {
+                height: 135px !important;
+            }
+
+            #appointeeGrid .appointee-content {
+                padding: 10px 9px 11px !important;
+            }
+
+            #appointeeGrid .appointee-content h3 {
+                font-size: 12px !important;
+            }
+
+            #appointeeGrid .appointee-position {
+                font-size: 10px !important;
+            }
+
+            #appointeeGrid .appointee-meta > span,
+            #appointeeGrid .appointee-constituency {
+                font-size: 9px !important;
+            }
+
+            #appointeeGrid .view-profile {
+                font-size: 10px !important;
+            }
+        }
+
+        @media (max-width: 380px) {
+            #appointeeGrid {
+                grid-template-columns: 1fr !important;
+            }
+
+            #appointeeGrid .appointee-photo {
+                height: 190px !important;
+            }
+        }
+
+
+        /* ==========================================
+           FINAL CARD TYPOGRAPHY & VERIFICATION FIX
+        ========================================== */
+
+        #appointeeGrid .appointee-content {
+            text-align: left !important;
+        }
+
+        #appointeeGrid .appointee-content h3,
+        #appointeeGrid .appointee-position,
+        #appointeeGrid .appointee-meta,
+        #appointeeGrid .appointee-meta > span,
+        #appointeeGrid .appointee-constituency {
+            text-align: left !important;
+        }
+
+        #appointeeGrid .appointee-content h3 {
+            min-height: 2.64em;
+            display: block;
+            letter-spacing: 0.15px;
+            overflow-wrap: break-word;
+            word-break: normal;
+        }
+
+        #appointeeGrid .appointee-position {
+            min-height: 3.0em;
+            display: block;
+            overflow-wrap: break-word;
+            word-break: normal;
+        }
+
+        #appointeeGrid .appointee-meta {
+            align-items: stretch;
+            width: 100%;
+        }
+
+        #appointeeGrid .appointee-meta > span,
+        #appointeeGrid .appointee-constituency {
+            width: 100%;
+        }
+
+        /* Constituency name and verification badge get separate lines
+           when needed, so the badge is never squeezed or clipped. */
+        #appointeeGrid .official-constituency,
+        #appointeeGrid .unverified-constituency {
+            display: flex !important;
+            align-items: flex-start !important;
+            justify-content: flex-start !important;
+            flex-wrap: wrap !important;
+            gap: 6px 7px !important;
+            width: 100%;
+            line-height: 1.5 !important;
+            text-align: left !important;
+        }
+
+        #appointeeGrid .official-constituency > i,
+        #appointeeGrid .unverified-constituency > i {
+            flex: 0 0 auto;
+            margin: 2px 0 0 !important;
+            line-height: 1.4;
+        }
+
+        #appointeeGrid .constituency-verified-badge,
+        #appointeeGrid .unverified-badge {
+            display: inline-flex !important;
+            flex: 0 0 auto;
+            align-items: center;
+            justify-content: center;
+            white-space: nowrap !important;
+            width: auto !important;
+            max-width: 100%;
+            margin: 1px 0 0 !important;
+            padding: 4px 8px !important;
+            border-radius: 5px;
+            font-size: 9px !important;
+            font-weight: 800;
+            line-height: 1.25 !important;
+            letter-spacing: 0.45px;
+            vertical-align: middle;
+        }
+
+        #appointeeGrid .constituency-verified-badge {
+            color: #17613d !important;
+            background: #e6f4eb !important;
+            border: 1px solid #a9d7ba !important;
+        }
+
+        #appointeeGrid .unverified-badge {
+            color: #805600 !important;
+            background: #fff3d2 !important;
+            border: 1px solid #e9ce82 !important;
+        }
+
+        #appointeeGrid .view-profile {
+            align-self: stretch !important;
+            justify-content: space-between !important;
+            text-align: left !important;
+        }
+
+        @media (max-width: 767.98px) {
+            #appointeeGrid .appointee-content h3 {
+                min-height: 0;
+            }
+
+            #appointeeGrid .appointee-position {
+                min-height: 0;
+            }
+
+            #appointeeGrid .constituency-verified-badge,
+            #appointeeGrid .unverified-badge {
+                font-size: 8px !important;
+                padding: 3px 6px !important;
+            }
+        }
+
     </style>
 </head>
 <body>
