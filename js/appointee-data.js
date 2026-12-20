@@ -7941,11 +7941,11 @@ birthday: "10-14",
     id: "app153",
     name: "AKUAMOAH EMMANUEL",
     position: "District Chief Executive",
-    constituency: "Bume",
+    constituency: "Buem",
     region: "Oti",
     parliament: "Youth Parliament Ghana",
     status: "active",
-    ministry: "Bume District Assembly",
+    ministry: "Buem District Assembly",
     appointmentDate: "13 December 2026",
     isMP: false,
     mpId: null,
@@ -7983,7 +7983,7 @@ birthday: "10-14",
 
     slogan: "Leadership, teamwork and meaningful youth participation.",
 
-    image: "images/akuamoah-emmanuel.jpeg",
+    image: "images/akuamoah-emmanuel1.jpeg",
     email: "akuamoahemmanuel264@gmail.com",
     phone: "+233595519350",
     website: "#",
@@ -8758,6 +8758,123 @@ birthday: "10-14",
     twitter: "#",
     instagram: "#",
     linkedin: "https://www.linkedin.com/in/gamel-baidoo-25188a2a9",
+    tiktok: "#"
+},
+    {
+    id: "app168",
+    name: "ABUBAKAR AMINU",
+    position: "District Chief Executive (DCE)",
+    constituency: "Dormaa East",
+    region: "Bono",
+    parliament: "Youth Parliament Ghana",
+    status: "active",
+    ministry: "Dormaa East District Assembly",
+    appointmentDate: "2 November 2026",
+    isMP: false,
+    mpId: null,
+
+    education: "University of Energy and Natural Resources (UENR), Sunyani — BSc Economics (In Progress); Dormaa Senior High School — General Arts (Completed 2021); Wamfie Islamic Junior High School — Completed 2018.",
+
+    profession: "Economics Student; Aspiring Economist, Consultant and Data Analyst.",
+
+    experience: "Intern, Ghana Revenue Authority (September–October 2026); Financial Secretary, Ghana Muslim Students' Association (GMSA-UENR), 2026/2027; General Secretary, Entrepreneurship Students' Association (EnSA), UENR; Sports Committee Secretary, GMSA-UENR; Senior Boys Prefect, Wamfie Islamic JHS (2018); Imam, GMSA-Dormass (2021); Presiding Officer, UENR SRC/LNUGS Elections (2025/2026); Executive Member, Aseda Foundation.",
+
+    biography: "Abubakar Aminu was born on 2 August 2002 and hails from Wamfie in the Dormaa East District of the Bono Region, Ghana. He comes from a family of nine children, comprising five girls and four boys, with both parents alive. Growing up in a large family has helped shape his sense of responsibility, discipline, perseverance and commitment to personal development. He is a young, ambitious and development-oriented individual with a strong interest in leadership, economics, youth empowerment and community development. He is currently pursuing a Bachelor of Science degree in Economics at the University of Energy and Natural Resources (UENR), Sunyani, with academic interests in economic development, financial management, data analysis and public policy. He began his education at Wamfie Islamic Junior High School, where he served as Senior Boys Prefect before completing his education in 2018. He later attended Dormaa Senior High School, completing his secondary education in 2021. Abubakar has held several leadership positions, including Financial Secretary of GMSA-UENR, General Secretary of the Entrepreneurship Students' Association, Sports Committee Secretary of GMSA-UENR and Imam of GMSA-Dormass. He also served as a Presiding Officer during the UENR SRC/LNUGS elections for the 2025/2026 academic year. In September and October 2026, he undertook an internship with the Ghana Revenue Authority, gaining exposure to public institutional operations and revenue administration. Beyond academics, he serves as an executive member of the Aseda Foundation, an NGO supporting community development, mentorship and opportunities for young people in Wamfie. He has also initiated a campaign against drug abuse among young people in his community. His long-term ambition is to become a distinguished economist, consultant and data analyst, applying research and evidence-based solutions to developmental challenges. He believes leadership is not merely about holding positions but about making a meaningful difference in the lives of others.",
+
+    vision: "To contribute to national development through economics, research, data-driven solutions and youth advocacy, while promoting leadership through service, continuous learning and the empowerment of others.",
+
+    plans: "To promote youth empowerment, community development, education and responsible leadership in Dormaa East. To encourage drug-abuse prevention initiatives, mentorship, economic awareness and opportunities for young people. To support evidence-based decision-making and initiatives that advance local development.",
+
+    contribution: "Initiated a campaign against drug abuse among young people in Wamfie; serves as an executive member of the Aseda Foundation, supporting community development and youth mentorship; contributed to student representation and organisational administration through various leadership roles; and participated in electoral administration as a Presiding Officer during UENR SRC/LNUGS elections.",
+
+    currentActivities: "Serving as District Chief Executive for Dormaa East under Youth Parliament Ghana; pursuing a BSc in Economics at UENR; serving as Financial Secretary of GMSA-UENR and an executive member of the Aseda Foundation.",
+
+    leadershipExperience: "Financial Secretary, Ghana Muslim Students' Association (GMSA-UENR), 2026/2027; General Secretary, Entrepreneurship Students' Association (EnSA), UENR; Sports Committee Secretary, GMSA-UENR; Senior Boys Prefect, Wamfie Islamic JHS (2018); Imam, GMSA-Dormass (2021); Presiding Officer, UENR SRC/LNUGS Elections (2025/2026); Executive Member, Aseda Foundation; District Chief Executive, Dormaa East — Youth Parliament Ghana.",
+
+    professionalExperience: "Intern, Ghana Revenue Authority (September–October 2026), gaining exposure to public institutional operations and revenue administration.",
+
+    focusAreas: [
+        "Youth Empowerment",
+        "Economic Development",
+        "Community Development",
+        "Drug Abuse Prevention",
+        "Education and Mentorship",
+        "Public Policy",
+        "Data Analysis",
+        "Financial Management",
+        "Good Governance",
+        "Youth Leadership"
+    ],
+
+    slogan: "Leadership Through Service, Empowerment Through Opportunity.",
+
+    image: "images/abubakar-aminu.jpeg",
+    email: "abubakaramin0698@gmail.com",
+    phone: "+233599380138",
+    website: "#",
+    facebook: "Amin Abubakar",
+    twitter: "@lord_zoic",
+    instagram: "@lord_zoic",
+    linkedin: "Aminu Abubakar",
+    tiktok: "@lord_zoic"
+},
+{
+    id: "app169",
+    name: "JEREMIAH OKANBAIDEN",
+    position: "District Chief Executive (DCE)",
+    constituency: "Ajumako Enyan Essiam",
+    region: "Central",
+    parliament: "Youth Parliament Ghana",
+    status: "active",
+    ministry: "Ajumako Enyan Essiam District Assembly",
+    appointmentDate: "December 2026",
+    isMP: false,
+    mpId: null,
+
+    education: "University of Cape Coast — BSc Medical Laboratory Science (2025–Present; Expected Completion: 2028); Enyan Denkyira Senior High Technical School — General Science, WASSCE (Completed 2023); Bisease Presbyterian Basic School — Basic Education, BECE.",
+
+    profession: "Medical Laboratory Science Student; Aspiring Medical Laboratory Scientist and Haematology Researcher; Entrepreneur.",
+
+    experience: "Founder and Chief Executive Officer, Fantasy Zone Chemicals; Laboratory Attachment, Our Lady of Grace Hospital, Breman Asikuma; General Secretary, TEIN UCC Dominase Campus; General Secretary, Senior Jeremiah Opoku Foundation; Local NUGS Representative, UCC Dominase Campus; Representative to Universities across Ghana; Boys' Prefect, Bisease Presbyterian Basic School; Vice President, Boys' Club, Bisease Presbyterian Basic School; General Secretary, Edenstech Science Club; Programmes Coordinator, Scripture Union, Edenstech Chapter; Prep and Library Prefect, Enyan Denkyira Senior High Technical School; Vice President, National Union of Presbyterian Students Ghana.",
+
+    biography: "Jeremiah Ocran Baiden was born on Tuesday, 15 March 2005, in Ajumako Bisease, within the Ajumako Enyan Essiam Constituency of the Central Region of Ghana, where he was also raised. Growing up in a community with limited access to certain essential amenities shaped his understanding of perseverance, resilience and determination. He believes that one's environment should not determine the heights one can attain and that discipline, determination and consistent effort can help individuals overcome challenges. Through interactions with community elders, political actors and other influential individuals, as well as participation in seminars and community engagements, he has developed a strong interest in leadership, public service, public speaking, youth empowerment and community development. He is currently pursuing a Bachelor of Science in Medical Laboratory Science at the University of Cape Coast, with an expected completion date of 2028. He has held several leadership positions from basic school through senior high school and tertiary education, including Boys' Prefect, General Secretary of the Edenstech Science Club, Programmes Coordinator of Scripture Union, Vice President of the National Union of Presbyterian Students Ghana and General Secretary of TEIN at the UCC Dominase Campus. He also serves as Local NUGS Representative at the campus and District Chief Executive under Youth Parliament Ghana. Beyond his academic and leadership commitments, he is the Founder and Chief Executive Officer of Fantasy Zone Chemicals, a chemical production enterprise producing Parazone liquid soap and detergents for household, local and industrial cleaning purposes. His professional interests include medical laboratory science, haematology research, healthcare delivery, entrepreneurship and public service. He is committed to using leadership and service to create meaningful opportunities and positive change in his community.",
+
+    vision: "To build an empowered, responsible and informed generation through education, effective leadership, community development and meaningful youth participation in decision-making. He believes that true leadership is measured by the positive impact made in the lives of the people one serves.",
+
+    plans: "To promote youth empowerment, educational development, community health awareness and responsible leadership in Ajumako Enyan Essiam. To encourage public speaking, mentorship, academic support, skills development and entrepreneurship among young people. To support initiatives that improve community participation and create opportunities for young people to contribute to local development.",
+
+    contribution: "Participated in community health screening activities in Bisease; served as a resource person during an educational outreach programme at Dominase District Assembly Junior High School for candidates preparing for the 2026 BECE; supported students with academic and examination materials; contributed to the organisation of a dinner and awards night at UCC Dominase Campus; and initiated and manages Fantasy Zone Chemicals. He has also contributed to student leadership, representation and community engagement through various organisational positions.",
+
+    currentActivities: "Serving as District Chief Executive under Youth Parliament Ghana; pursuing a BSc in Medical Laboratory Science at the University of Cape Coast; Founder and CEO of Fantasy Zone Chemicals; General Secretary of TEIN UCC Dominase Campus; General Secretary of Senior Jeremiah Opoku Foundation; and Local NUGS Representative at UCC Dominase Campus.",
+
+    leadershipExperience: "Boys' Prefect, Bisease Presbyterian Basic School (2019/2020); Vice President, Boys' Club, Bisease Presbyterian Basic School (2019/2020); General Secretary, Edenstech Science Club (2021/2022 and 2022/2023); Programmes Coordinator, Scripture Union, Edenstech Chapter (2022/2023); Prep and Library Prefect, Enyan Denkyira Senior High Technical School (2022/2023); Vice President, National Union of Presbyterian Students Ghana (2022/2023); General Secretary, TEIN UCC Dominase Campus; General Secretary, Senior Jeremiah Opoku Foundation; Local NUGS Representative, UCC Dominase Campus; Representative to Universities across Ghana; District Chief Executive, Youth Parliament Ghana.",
+
+    professionalExperience: "Founder and Chief Executive Officer, Fantasy Zone Chemicals — chemical production enterprise involved in the production of Parazone liquid soap and detergents for household, local and industrial cleaning purposes; Laboratory Attachment, Our Lady of Grace Hospital, Breman Asikuma — practical exposure to laboratory procedures and professional medical laboratory practice.",
+
+    focusAreas: [
+        "Youth Empowerment",
+        "Community Development",
+        "Education and Mentorship",
+        "Healthcare and Health Awareness",
+        "Medical Laboratory Science",
+        "Haematology Research",
+        "Entrepreneurship",
+        "Public Speaking",
+        "Good Governance",
+        "Youth Leadership",
+        "Academic Development"
+    ],
+
+    slogan: "Leadership Through Service, Transforming Lives Through Impact.",
+
+    image: "images/jeremiah-okanbaiden.jpeg",
+    email: "jobaiden2005@gmail.com",
+    phone: "0545586813 / 0506443330 / 0206431055",
+    website: "https://baidenbainfo.com.free",
+    facebook: "https://www.fb.com/l/6lp1kJRRR",
+    twitter: "https://x.com/jbocran42570",
+    instagram: "https://www.instagram.com/baidenbaebo?utm_source=qr&knvt=MTBlbjhiZG5mMjZucw==",
+    linkedin: "https://www.linkedin.com/in/jeremiah-ocran-baiden-7265a9411?utm_source=share_via&utm_content=profile&utm_medium=member_android",
     tiktok: "#"
 },
 
