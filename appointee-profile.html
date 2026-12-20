@@ -50,10 +50,8 @@
           href="css/style.css">
 
 
-    <!-- Favicon -->
-    <link rel="icon"
-          type="image/webp"
-          href="images/logo.webp">
+    <!-- Favicon: use the official YPG logo consistently -->
+    <!-- The primary favicon declaration above points to /images/YPG-LOGO.webp -->
 
 
     <!-- Open Graph -->
@@ -360,21 +358,49 @@
 
         .info-list li {
 
-            display: flex;
+            display: grid;
 
-            justify-content: space-between;
+            grid-template-columns: 160px minmax(0, 1fr);
 
-            gap: 30px;
+            align-items: start;
 
-            padding: 13px 0;
+            column-gap: 28px;
 
-            border-bottom: 1px solid var(--border);
+            padding: 15px 16px;
+
+            margin-bottom: 10px;
+
+            background: #ffffff;
+
+            border: 1px solid var(--border);
+
+            border-radius: 10px;
+
+            box-shadow: 0 2px 8px rgba(7, 27, 53, 0.035);
+
+            transition:
+                background-color 0.25s ease,
+                border-color 0.25s ease,
+                box-shadow 0.25s ease,
+                transform 0.25s ease;
         }
 
 
         .info-list li:last-child {
 
-            border-bottom: none;
+            margin-bottom: 0;
+        }
+
+
+        .info-list li:hover {
+
+            background: #fffaf0;
+
+            border-color: rgba(176, 141, 87, 0.55);
+
+            box-shadow: 0 8px 22px rgba(7, 27, 53, 0.09);
+
+            transform: translateY(-2px);
         }
 
 
@@ -384,7 +410,11 @@
 
             font-size: 14px;
 
-            min-width: 120px;
+            font-weight: 700;
+
+            line-height: 1.7;
+
+            min-width: 0;
         }
 
 
@@ -394,9 +424,43 @@
 
             font-size: 14px;
 
-            text-align: right;
+            line-height: 1.8;
 
-            flex: 1;
+            text-align: left;
+
+            min-width: 0;
+
+            overflow-wrap: anywhere;
+        }
+
+
+        /* Keep information rows aligned on smaller screens */
+
+        @media (max-width: 767px) {
+
+            .info-list li {
+
+                grid-template-columns: 1fr;
+
+                row-gap: 5px;
+
+                padding: 14px;
+
+                margin-bottom: 9px;
+            }
+
+            .info-list strong {
+
+                font-size: 13px;
+            }
+
+            .info-list span {
+
+                font-size: 13px;
+
+                line-height: 1.7;
+            }
+
         }
 
 
@@ -796,6 +860,7 @@
     }
 
 }
+
 
     </style>
 
